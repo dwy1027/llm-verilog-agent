@@ -1,0 +1,9 @@
+dataset,problem_id,max_repairs,passed,repairs_used,attempts,stage,lint_ok,mismatches,samples
+builtin,adder4,0,True,0,1,pass,True,0,256
+builtin,and2,0,True,0,1,pass,True,0,4
+builtin,detect101,0,True,0,1,pass,True,0,17
+builtin,dff_arst,0,True,0,1,pass,True,0,5
+builtin,mux2,0,True,0,1,pass,True,0,8
+builtin,prio_enc4,0,True,0,1,pass,True,0,16
+builtin,shift4,0,True,0,1,pass,True,0,9
+builtin,upcount4,0,True,0,1,pass,True,0,21

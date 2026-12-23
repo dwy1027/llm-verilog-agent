@@ -1,0 +1,22 @@
+{
+  "round": 0,
+  "raw_response": "```verilog\nmodule TopModule (\n    output reg out\n);\n\nalways @(posedge clk or negedge rst) begin\n    out <= 0;\nend\n\nendmodule\n```",
+  "hdl": "module TopModule (\n    output reg out\n);\n\nalways @(posedge clk or negedge rst) begin\n    out <= 0;\nend\n\nendmodule\n",
+  "check": {
+    "passed": false,
+    "stage": "compile",
+    "lint_ok": false,
+    "compile_ok": false,
+    "sim_ok": false,
+    "mismatches": null,
+    "samples": null,
+    "stdout": "",
+    "stderr": "/workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v:5: error: Unable to bind wire/reg/memory `clk' in `tb.top_module1'\n/workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v:5: error: Failed to evaluate event expression 'posedge clk'.\n/workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v:5: error: Unable to bind wire/reg/memory `rst' in `tb.top_module1'\n/workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v:5: error: Failed to evaluate event expression 'negedge rst'.\n4 error(s) during elaboration.\n",
+    "feedback": "%Error: /workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v:5:18: Can't find definition of variable: 'clk'\n    5 | always @(posedge clk or negedge rst) begin\n      |                  ^~~\n%Error: /workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v:5:33: Can't find definition of variable: 'rst'\n    5 | always @(posedge clk or negedge rst) begin\n      |                                 ^~~\n%Error: Exiting due to 2 error(s)\n\n/workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v:5: error: Unable to bind wire/reg/memory `clk' in `tb.top_module1'\n/workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v:5: error: Failed to evaluate event expression 'posedge clk'.\n/workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v:5: error: Unable to bind wire/reg/memory `rst' in `tb.top_module1'\n/workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v:5: error: Failed to evaluate event expression 'negedge rst'.\n4 error(s) during elaboration.",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v",
+      "iverilog -g2012 -o /workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/sim.vvp /workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/dut.v /workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/Prob002_m2014_q4i_test.sv /workspace/results/local_verilogeval_subset/repairs_0/Prob002_m2014_q4i/round_0/Prob002_m2014_q4i_ref.sv"
+    ]
+  },
+  "error": null
+}

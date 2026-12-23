@@ -1,0 +1,32 @@
+{
+  "problem_id": "prio_enc4",
+  "passed": false,
+  "repairs_used": 0,
+  "max_repairs": 0,
+  "final_hdl": "module TopModule (\n  input  [3:0] in,\n  output reg [1:0] idx,\n  output valid\n);\n  assign valid = |in;\n  always @(*) begin\n    casez (in)\n      4'b???1: idx = 2'd0;\n      4'b??10: idx = 2'd1;\n      4'b?100: idx = 2'd2;\n      4'b1000: idx = 2'd3;\n      default: idx = 2'd0;\n    endcase\n  end\nendmodule\n",
+  "attempts": [
+    {
+      "round": 0,
+      "raw_response": "```verilog\nmodule TopModule (\n  input  [3:0] in,\n  output reg [1:0] idx,\n  output valid\n);\n  assign valid = |in;\n  always @(*) begin\n    casez (in)\n      4'b???1: idx = 2'd0;\n      4'b??10: idx = 2'd1;\n      4'b?100: idx = 2'd2;\n      4'b1000: idx = 2'd3;\n      default: idx = 2'd0;\n    endcase\n  end\nendmodule\n```\n",
+      "hdl": "module TopModule (\n  input  [3:0] in,\n  output reg [1:0] idx,\n  output valid\n);\n  assign valid = |in;\n  always @(*) begin\n    casez (in)\n      4'b???1: idx = 2'd0;\n      4'b??10: idx = 2'd1;\n      4'b?100: idx = 2'd2;\n      4'b1000: idx = 2'd3;\n      default: idx = 2'd0;\n    endcase\n  end\nendmodule\n",
+      "check": {
+        "passed": false,
+        "stage": "simulate",
+        "lint_ok": true,
+        "compile_ok": true,
+        "sim_ok": false,
+        "mismatches": 11,
+        "samples": 16,
+        "stdout": "mismatch in=0011 idx=0 valid=1 expected idx=1 valid=1\nmismatch in=0101 idx=0 valid=1 expected idx=2 valid=1\nmismatch in=0110 idx=1 valid=1 expected idx=2 valid=1\nmismatch in=0111 idx=0 valid=1 expected idx=2 valid=1\nmismatch in=1001 idx=0 valid=1 expected idx=3 valid=1\nmismatch in=1010 idx=1 valid=1 expected idx=3 valid=1\nmismatch in=1011 idx=0 valid=1 expected idx=3 valid=1\nmismatch in=1100 idx=2 valid=1 expected idx=3 valid=1\nmismatch in=1101 idx=0 valid=1 expected idx=3 valid=1\nmismatch in=1110 idx=1 valid=1 expected idx=3 valid=1\nmismatch in=1111 idx=0 valid=1 expected idx=3 valid=1\nMismatches: 11 in 16 samples\nTEST FAILED\n/workspace/results/mock_builtin/repairs_0/prio_enc4/round_0/tb.v:33: $finish called at 16000 (1ps)\n",
+        "stderr": "",
+        "feedback": "mismatch in=0011 idx=0 valid=1 expected idx=1 valid=1\nmismatch in=0101 idx=0 valid=1 expected idx=2 valid=1\nmismatch in=0110 idx=1 valid=1 expected idx=2 valid=1\nmismatch in=0111 idx=0 valid=1 expected idx=2 valid=1\nmismatch in=1001 idx=0 valid=1 expected idx=3 valid=1\nmismatch in=1010 idx=1 valid=1 expected idx=3 valid=1\nmismatch in=1011 idx=0 valid=1 expected idx=3 valid=1\nmismatch in=1100 idx=2 valid=1 expected idx=3 valid=1\nmismatch in=1101 idx=0 valid=1 expected idx=3 valid=1\nmismatch in=1110 idx=1 valid=1 expected idx=3 valid=1\nmismatch in=1111 idx=0 valid=1 expected idx=3 valid=1\nMismatches: 11 in 16 samples\nTEST FAILED\n/workspace/results/mock_builtin/repairs_0/prio_enc4/round_0/tb.v:33: $finish called at 16000 (1ps)",
+        "commands": [
+          "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/mock_builtin/repairs_0/prio_enc4/round_0/dut.v",
+          "iverilog -g2012 -o /workspace/results/mock_builtin/repairs_0/prio_enc4/round_0/sim.vvp /workspace/results/mock_builtin/repairs_0/prio_enc4/round_0/dut.v /workspace/results/mock_builtin/repairs_0/prio_enc4/round_0/tb.v",
+          "vvp /workspace/results/mock_builtin/repairs_0/prio_enc4/round_0/sim.vvp"
+        ]
+      },
+      "error": null
+    }
+  ]
+}

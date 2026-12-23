@@ -1,0 +1,8 @@
+Implement a module named TopModule with the following interface.
+
+ - input        clk
+ - input        rst
+ - input        sin
+ - output [3:0] q
+
+q is a 4-bit shift register. rst is an active-HIGH synchronous reset that clears q to 0 on the rising edge of clk. When rst is LOW, each rising edge shifts q left by one bit: q[3] is discarded, q[2:0] move toward the MSB, and sin enters q[0]. After the testbench reset edge, q must be 0.

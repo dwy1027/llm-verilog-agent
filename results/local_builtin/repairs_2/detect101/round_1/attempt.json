@@ -1,0 +1,23 @@
+{
+  "round": 1,
+  "raw_response": "```verilog\nmodule TopModule (\n    input clk,\n    input rst,\n    input din,\n    output detected\n);\n\n    reg [2:0] state = 3'b000;\n    reg [2:0] prev_state = 3'b000;\n    reg detected_reg = 1'b0;\n\n    always @(posedge clk or posedge rst) begin\n        if (rst) begin\n            state <= 3'b000;\n            prev_state <= 3'b000;\n            detected_reg <= 1'b0;\n        end else begin\n            prev_state <= state;\n            case (state)\n                3'b000: begin\n                    if (din == 1'b1) begin\n                        state <= 3'b001;\n                    end\n                end\n                3'b001: begin\n                    if (din == 1'b0) begin\n                        state <= 3'b010;\n                    end\n                end\n                3'b010: begin\n                    if (din == 1'b1) begin\n                        state <= 3'b000;\n                        detected_reg <= 1'b1;\n                    end\n                end\n                default: begin\n                    state <= 3'b000;\n                    detected_reg <= 1'b0;\n                end\n            endcase\n        end\n    end\n\n    assign detected = detected_reg;\n\nendmodule\n```",
+  "hdl": "module TopModule (\n    input clk,\n    input rst,\n    input din,\n    output detected\n);\n\n    reg [2:0] state = 3'b000;\n    reg [2:0] prev_state = 3'b000;\n    reg detected_reg = 1'b0;\n\n    always @(posedge clk or posedge rst) begin\n        if (rst) begin\n            state <= 3'b000;\n            prev_state <= 3'b000;\n            detected_reg <= 1'b0;\n        end else begin\n            prev_state <= state;\n            case (state)\n                3'b000: begin\n                    if (din == 1'b1) begin\n                        state <= 3'b001;\n                    end\n                end\n                3'b001: begin\n                    if (din == 1'b0) begin\n                        state <= 3'b010;\n                    end\n                end\n                3'b010: begin\n                    if (din == 1'b1) begin\n                        state <= 3'b000;\n                        detected_reg <= 1'b1;\n                    end\n                end\n                default: begin\n                    state <= 3'b000;\n                    detected_reg <= 1'b0;\n                end\n            endcase\n        end\n    end\n\n    assign detected = detected_reg;\n\nendmodule\n",
+  "check": {
+    "passed": false,
+    "stage": "simulate",
+    "lint_ok": true,
+    "compile_ok": true,
+    "sim_ok": false,
+    "mismatches": 7,
+    "samples": 17,
+    "stdout": "mismatch i=4 din=0 detected=1 expected=0 window=010\nmismatch i=6 din=1 detected=1 expected=0 window=011\nmismatch i=7 din=0 detected=1 expected=0 window=110\nmismatch i=9 din=0 detected=1 expected=0 window=010\nmismatch i=11 din=1 detected=1 expected=0 window=011\nmismatch i=12 din=0 detected=1 expected=0 window=110\nmismatch i=14 din=0 detected=1 expected=0 window=010\nMismatches: 7 in 17 samples\nTEST FAILED\n/workspace/results/local_builtin/repairs_2/detect101/round_1/tb.v:45: $finish called at 166000 (1ps)\n",
+    "stderr": "",
+    "feedback": "mismatch i=4 din=0 detected=1 expected=0 window=010\nmismatch i=6 din=1 detected=1 expected=0 window=011\nmismatch i=7 din=0 detected=1 expected=0 window=110\nmismatch i=9 din=0 detected=1 expected=0 window=010\nmismatch i=11 din=1 detected=1 expected=0 window=011\nmismatch i=12 din=0 detected=1 expected=0 window=110\nmismatch i=14 din=0 detected=1 expected=0 window=010\nMismatches: 7 in 17 samples\nTEST FAILED\n/workspace/results/local_builtin/repairs_2/detect101/round_1/tb.v:45: $finish called at 166000 (1ps)",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/local_builtin/repairs_2/detect101/round_1/dut.v",
+      "iverilog -g2012 -o /workspace/results/local_builtin/repairs_2/detect101/round_1/sim.vvp /workspace/results/local_builtin/repairs_2/detect101/round_1/dut.v /workspace/results/local_builtin/repairs_2/detect101/round_1/tb.v",
+      "vvp /workspace/results/local_builtin/repairs_2/detect101/round_1/sim.vvp"
+    ]
+  },
+  "error": null
+}

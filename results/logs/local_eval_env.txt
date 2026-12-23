@@ -1,0 +1,9 @@
+date_utc: 2026-12-23T20:41:33Z
+python: Python 3.12.3
+iverilog: Icarus Verilog version 12.0 (stable) ()
+verilator: Verilator 5.020 2024-01-01 rev (Debian 5.020-1)
+llama_server: /tmp/llama/llama-b13666/llama-server (b13666)
+model_file: /tmp/models/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf
+model_source: https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF
+cpu_count: 4
+api_key_present: no

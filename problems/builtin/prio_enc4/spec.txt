@@ -1,0 +1,7 @@
+Implement a module named TopModule with the following interface.
+
+ - input  [3:0] in
+ - output [1:0] idx
+ - output       valid
+
+This is a 4-to-2 priority encoder. valid is HIGH when any bit of in is HIGH. idx is the index of the highest-priority set bit, where in[3] has the highest priority and in[0] has the lowest. If in is 4'b0000, valid is LOW and idx is 0. Examples: in=4'b0001 -> idx=0; in=4'b0010 -> idx=1; in=4'b0100 -> idx=2; in=4'b1000 or 4'b1111 -> idx=3.

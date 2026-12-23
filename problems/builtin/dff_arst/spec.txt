@@ -1,0 +1,8 @@
+Implement a module named TopModule with the following interface. All ports are one bit.
+
+ - input  clk
+ - input  arst
+ - input  d
+ - output q
+
+q is a D flip-flop. arst is an active-HIGH asynchronous reset: when arst is HIGH, q must become LOW immediately. On the rising edge of clk, if arst is LOW, q must take the value of d. q must be LOW after reset until the first capturing clock edge.

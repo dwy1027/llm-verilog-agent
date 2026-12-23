@@ -1,0 +1,23 @@
+{
+  "round": 0,
+  "raw_response": "```verilog\nmodule TopModule (\n  input  [3:0] a,\n  input  [3:0] b,\n  output [3:0] sum,\n  output       cout\n);\n  assign sum = a + b;\n  assign cout = 1'b0;\nendmodule\n```\n",
+  "hdl": "module TopModule (\n  input  [3:0] a,\n  input  [3:0] b,\n  output [3:0] sum,\n  output       cout\n);\n  assign sum = a + b;\n  assign cout = 1'b0;\nendmodule\n",
+  "check": {
+    "passed": false,
+    "stage": "simulate",
+    "lint_ok": true,
+    "compile_ok": true,
+    "sim_ok": false,
+    "mismatches": 120,
+    "samples": 256,
+    "stdout": "mismatch a=1 b=15 got=0_0000 expected=10000\nmismatch a=2 b=14 got=0_0000 expected=10000\nmismatch a=2 b=15 got=0_0001 expected=10001\nmismatch a=3 b=13 got=0_0000 expected=10000\nmismatch a=3 b=14 got=0_0001 expected=10001\nmismatch a=3 b=15 got=0_0010 expected=10010\nmismatch a=4 b=12 got=0_0000 expected=10000\nmismatch a=4 b=13 got=0_0001 expected=10001\nMismatches: 120 in 256 samples\nTEST FAILED\n/workspace/results/mock_builtin/repairs_0/adder4/round_0/tb.v:28: $finish called at 256000 (1ps)\n",
+    "stderr": "",
+    "feedback": "mismatch a=1 b=15 got=0_0000 expected=10000\nmismatch a=2 b=14 got=0_0000 expected=10000\nmismatch a=2 b=15 got=0_0001 expected=10001\nmismatch a=3 b=13 got=0_0000 expected=10000\nmismatch a=3 b=14 got=0_0001 expected=10001\nmismatch a=3 b=15 got=0_0010 expected=10010\nmismatch a=4 b=12 got=0_0000 expected=10000\nmismatch a=4 b=13 got=0_0001 expected=10001\nMismatches: 120 in 256 samples\nTEST FAILED\n/workspace/results/mock_builtin/repairs_0/adder4/round_0/tb.v:28: $finish called at 256000 (1ps)",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/mock_builtin/repairs_0/adder4/round_0/dut.v",
+      "iverilog -g2012 -o /workspace/results/mock_builtin/repairs_0/adder4/round_0/sim.vvp /workspace/results/mock_builtin/repairs_0/adder4/round_0/dut.v /workspace/results/mock_builtin/repairs_0/adder4/round_0/tb.v",
+      "vvp /workspace/results/mock_builtin/repairs_0/adder4/round_0/sim.vvp"
+    ]
+  },
+  "error": null
+}

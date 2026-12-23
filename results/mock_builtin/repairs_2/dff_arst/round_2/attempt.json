@@ -1,0 +1,22 @@
+{
+  "round": 2,
+  "raw_response": "```verilog\nmodule TopModule (\n  input  clk,\n  input  arst,\n  input  d,\n  output reg q\n);\n  always @(posedge clk or posedge arst) begin\n    if (arst) q <= 1'b0;\n    else      q <= d;\n  end\nendmodule\n```\n",
+  "hdl": "module TopModule (\n  input  clk,\n  input  arst,\n  input  d,\n  output reg q\n);\n  always @(posedge clk or posedge arst) begin\n    if (arst) q <= 1'b0;\n    else      q <= d;\n  end\nendmodule\n",
+  "check": {
+    "passed": false,
+    "stage": "compile",
+    "lint_ok": false,
+    "compile_ok": false,
+    "sim_ok": false,
+    "mismatches": null,
+    "samples": null,
+    "stdout": "",
+    "stderr": "results/mock_builtin/repairs_2/dff_arst/round_2/dut.v: No such file or directory\nNo top level modules, and no -s option.\n",
+    "feedback": "%Error: Cannot find file containing module: results/mock_builtin/repairs_2/dff_arst/round_2/dut.v\n%Error: This may be because there's no search path specified with -I<dir>.\n        ... Looked in:\n             results/mock_builtin/repairs_2/dff_arst/round_2/dut.v\n             results/mock_builtin/repairs_2/dff_arst/round_2/dut.v.v\n             results/mock_builtin/repairs_2/dff_arst/round_2/dut.v.sv\n             obj_dir/results/mock_builtin/repairs_2/dff_arst/round_2/dut.v\n             obj_dir/results/mock_builtin/repairs_2/dff_arst/round_2/dut.v.v\n             obj_dir/results/mock_builtin/repairs_2/dff_arst/round_2/dut.v.sv\n%Error: Exiting due to 2 error(s)\n\nresults/mock_builtin/repairs_2/dff_arst/round_2/dut.v: No such file or directory\nNo top level modules, and no -s option.",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule results/mock_builtin/repairs_2/dff_arst/round_2/dut.v",
+      "iverilog -g2012 -o results/mock_builtin/repairs_2/dff_arst/round_2/sim.vvp results/mock_builtin/repairs_2/dff_arst/round_2/dut.v results/mock_builtin/repairs_2/dff_arst/round_2/tb.v"
+    ]
+  },
+  "error": null
+}

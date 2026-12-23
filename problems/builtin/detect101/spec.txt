@@ -1,0 +1,8 @@
+Implement a module named TopModule with the following interface. All ports are one bit.
+
+ - input  clk
+ - input  rst
+ - input  din
+ - output detected
+
+This is a Moore sequence detector for the bit pattern 101 on din, sampled on the rising edge of clk. Overlapping matches are allowed: the final 1 of one match may start the next. rst is an active-HIGH synchronous reset. After the rising edge that completes a 101 pattern, detected must be HIGH until the next rising edge. detected must be LOW in every other cycle, including while rst is HIGH. The testbench holds rst HIGH for the first clock edge.

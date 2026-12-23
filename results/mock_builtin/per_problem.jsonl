@@ -1,0 +1,16 @@
+{"dataset": "builtin", "problem_id": "adder4", "max_repairs": 0, "passed": false, "repairs_used": 0, "attempts": 1, "stage": "simulate", "lint_ok": true, "mismatches": 120, "samples": 256}
+{"dataset": "builtin", "problem_id": "and2", "max_repairs": 0, "passed": false, "repairs_used": 0, "attempts": 1, "stage": "simulate", "lint_ok": true, "mismatches": 2, "samples": 4}
+{"dataset": "builtin", "problem_id": "detect101", "max_repairs": 0, "passed": false, "repairs_used": 0, "attempts": 1, "stage": "simulate", "lint_ok": true, "mismatches": 12, "samples": 17}
+{"dataset": "builtin", "problem_id": "dff_arst", "max_repairs": 0, "passed": false, "repairs_used": 0, "attempts": 1, "stage": "simulate", "lint_ok": true, "mismatches": 1, "samples": 5}
+{"dataset": "builtin", "problem_id": "mux2", "max_repairs": 0, "passed": false, "repairs_used": 0, "attempts": 1, "stage": "simulate", "lint_ok": true, "mismatches": 4, "samples": 8}
+{"dataset": "builtin", "problem_id": "prio_enc4", "max_repairs": 0, "passed": false, "repairs_used": 0, "attempts": 1, "stage": "simulate", "lint_ok": true, "mismatches": 11, "samples": 16}
+{"dataset": "builtin", "problem_id": "shift4", "max_repairs": 0, "passed": false, "repairs_used": 0, "attempts": 1, "stage": "simulate", "lint_ok": true, "mismatches": 6, "samples": 9}
+{"dataset": "builtin", "problem_id": "upcount4", "max_repairs": 0, "passed": false, "repairs_used": 0, "attempts": 1, "stage": "simulate", "lint_ok": true, "mismatches": 17, "samples": 21}
+{"dataset": "builtin", "problem_id": "adder4", "max_repairs": 2, "passed": true, "repairs_used": 1, "attempts": 2, "stage": "pass", "lint_ok": true, "mismatches": 0, "samples": 256}
+{"dataset": "builtin", "problem_id": "and2", "max_repairs": 2, "passed": true, "repairs_used": 1, "attempts": 2, "stage": "pass", "lint_ok": true, "mismatches": 0, "samples": 4}
+{"dataset": "builtin", "problem_id": "detect101", "max_repairs": 2, "passed": true, "repairs_used": 1, "attempts": 2, "stage": "pass", "lint_ok": true, "mismatches": 0, "samples": 17}
+{"dataset": "builtin", "problem_id": "dff_arst", "max_repairs": 2, "passed": true, "repairs_used": 1, "attempts": 2, "stage": "pass", "lint_ok": true, "mismatches": 0, "samples": 5}
+{"dataset": "builtin", "problem_id": "mux2", "max_repairs": 2, "passed": true, "repairs_used": 1, "attempts": 2, "stage": "pass", "lint_ok": true, "mismatches": 0, "samples": 8}
+{"dataset": "builtin", "problem_id": "prio_enc4", "max_repairs": 2, "passed": true, "repairs_used": 1, "attempts": 2, "stage": "pass", "lint_ok": true, "mismatches": 0, "samples": 16}
+{"dataset": "builtin", "problem_id": "shift4", "max_repairs": 2, "passed": true, "repairs_used": 1, "attempts": 2, "stage": "pass", "lint_ok": true, "mismatches": 0, "samples": 9}
+{"dataset": "builtin", "problem_id": "upcount4", "max_repairs": 2, "passed": true, "repairs_used": 1, "attempts": 2, "stage": "pass", "lint_ok": true, "mismatches": 0, "samples": 21}

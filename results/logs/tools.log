@@ -1,0 +1,5 @@
+{
+  "iverilog": true,
+  "vvp": true,
+  "verilator": true
+}

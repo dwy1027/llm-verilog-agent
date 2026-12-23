@@ -1,0 +1,8 @@
+Implement a module named TopModule with the following interface.
+
+ - input  [3:0] a
+ - input  [3:0] b
+ - output [3:0] sum
+ - output       cout
+
+The module is a 4-bit adder. {cout, sum} must equal a + b.
