@@ -1,0 +1,32 @@
+{
+  "problem_id": "adder4",
+  "passed": true,
+  "repairs_used": 0,
+  "max_repairs": 0,
+  "final_hdl": "module TopModule (\n  input  [3:0] a,\n  input  [3:0] b,\n  output [3:0] sum,\n  output       cout\n);\n  assign {cout, sum} = a + b;\nendmodule\n",
+  "attempts": [
+    {
+      "round": 0,
+      "raw_response": "```verilog\nmodule TopModule (\n  input  [3:0] a,\n  input  [3:0] b,\n  output [3:0] sum,\n  output       cout\n);\n  assign {cout, sum} = a + b;\nendmodule\n```\n",
+      "hdl": "module TopModule (\n  input  [3:0] a,\n  input  [3:0] b,\n  output [3:0] sum,\n  output       cout\n);\n  assign {cout, sum} = a + b;\nendmodule\n",
+      "check": {
+        "passed": true,
+        "stage": "pass",
+        "lint_ok": true,
+        "compile_ok": true,
+        "sim_ok": true,
+        "mismatches": 0,
+        "samples": 256,
+        "stdout": "Mismatches: 0 in 256 samples\nTEST PASSED\n/workspace/results/oracle_builtin/repairs_0/adder4/round_0/tb.v:28: $finish called at 256000 (1ps)\n",
+        "stderr": "",
+        "feedback": "",
+        "commands": [
+          "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/oracle_builtin/repairs_0/adder4/round_0/dut.v",
+          "iverilog -g2012 -o /workspace/results/oracle_builtin/repairs_0/adder4/round_0/sim.vvp /workspace/results/oracle_builtin/repairs_0/adder4/round_0/dut.v /workspace/results/oracle_builtin/repairs_0/adder4/round_0/tb.v",
+          "vvp /workspace/results/oracle_builtin/repairs_0/adder4/round_0/sim.vvp"
+        ]
+      },
+      "error": null
+    }
+  ]
+}

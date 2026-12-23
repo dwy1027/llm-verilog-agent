@@ -1,0 +1,32 @@
+{
+  "problem_id": "detect101",
+  "passed": true,
+  "repairs_used": 0,
+  "max_repairs": 0,
+  "final_hdl": "module TopModule (\n  input  clk,\n  input  rst,\n  input  din,\n  output detected\n);\n  localparam S0 = 2'd0, S1 = 2'd1, S2 = 2'd2, S3 = 2'd3;\n  reg [1:0] state;\n\n  always @(posedge clk) begin\n    if (rst) state <= S0;\n    else begin\n      case (state)\n        S0: state <= din ? S1 : S0;\n        S1: state <= din ? S1 : S2;\n        S2: state <= din ? S3 : S0;\n        S3: state <= din ? S1 : S2;\n        default: state <= S0;\n      endcase\n    end\n  end\n\n  assign detected = (state == S3);\nendmodule\n",
+  "attempts": [
+    {
+      "round": 0,
+      "raw_response": "```verilog\nmodule TopModule (\n  input  clk,\n  input  rst,\n  input  din,\n  output detected\n);\n  localparam S0 = 2'd0, S1 = 2'd1, S2 = 2'd2, S3 = 2'd3;\n  reg [1:0] state;\n\n  always @(posedge clk) begin\n    if (rst) state <= S0;\n    else begin\n      case (state)\n        S0: state <= din ? S1 : S0;\n        S1: state <= din ? S1 : S2;\n        S2: state <= din ? S3 : S0;\n        S3: state <= din ? S1 : S2;\n        default: state <= S0;\n      endcase\n    end\n  end\n\n  assign detected = (state == S3);\nendmodule\n```\n",
+      "hdl": "module TopModule (\n  input  clk,\n  input  rst,\n  input  din,\n  output detected\n);\n  localparam S0 = 2'd0, S1 = 2'd1, S2 = 2'd2, S3 = 2'd3;\n  reg [1:0] state;\n\n  always @(posedge clk) begin\n    if (rst) state <= S0;\n    else begin\n      case (state)\n        S0: state <= din ? S1 : S0;\n        S1: state <= din ? S1 : S2;\n        S2: state <= din ? S3 : S0;\n        S3: state <= din ? S1 : S2;\n        default: state <= S0;\n      endcase\n    end\n  end\n\n  assign detected = (state == S3);\nendmodule\n",
+      "check": {
+        "passed": true,
+        "stage": "pass",
+        "lint_ok": true,
+        "compile_ok": true,
+        "sim_ok": true,
+        "mismatches": 0,
+        "samples": 17,
+        "stdout": "Mismatches: 0 in 17 samples\nTEST PASSED\n/workspace/results/oracle_builtin/repairs_0/detect101/round_0/tb.v:45: $finish called at 166000 (1ps)\n",
+        "stderr": "",
+        "feedback": "",
+        "commands": [
+          "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/oracle_builtin/repairs_0/detect101/round_0/dut.v",
+          "iverilog -g2012 -o /workspace/results/oracle_builtin/repairs_0/detect101/round_0/sim.vvp /workspace/results/oracle_builtin/repairs_0/detect101/round_0/dut.v /workspace/results/oracle_builtin/repairs_0/detect101/round_0/tb.v",
+          "vvp /workspace/results/oracle_builtin/repairs_0/detect101/round_0/sim.vvp"
+        ]
+      },
+      "error": null
+    }
+  ]
+}

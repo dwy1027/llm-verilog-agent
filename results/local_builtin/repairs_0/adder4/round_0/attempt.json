@@ -1,0 +1,22 @@
+{
+  "round": 0,
+  "raw_response": "```verilog\nmodule TopModule (\n    input  [3:0] a,\n    input  [3:0] b,\n    output [3:0] sum,\n    output       cout\n);\n\n    reg [3:0] adderResult;\n    reg [1:0] carry;\n\n    always @(a, b) begin\n        adderResult = a + b;\n        carry = adderResult[4];\n        sum = adderResult[3:0];\n        cout = carry;\n    end\n\nendmodule\n```",
+  "hdl": "module TopModule (\n    input  [3:0] a,\n    input  [3:0] b,\n    output [3:0] sum,\n    output       cout\n);\n\n    reg [3:0] adderResult;\n    reg [1:0] carry;\n\n    always @(a, b) begin\n        adderResult = a + b;\n        carry = adderResult[4];\n        sum = adderResult[3:0];\n        cout = carry;\n    end\n\nendmodule\n",
+  "check": {
+    "passed": false,
+    "stage": "compile",
+    "lint_ok": false,
+    "compile_ok": false,
+    "sim_ok": false,
+    "mismatches": null,
+    "samples": null,
+    "stdout": "",
+    "stderr": "/workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:14: error: sum is not a valid l-value in tb.dut.\n/workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:4:      : sum is declared here as wire.\n/workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:15: error: cout is not a valid l-value in tb.dut.\n/workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:5:      : cout is declared here as wire.\n2 error(s) during elaboration.\n",
+    "feedback": "%Warning-SELRANGE: /workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:13:28: Selection index out of range: 4:4 outside 3:0\n                                                                                        : ... note: In instance 'TopModule'\n   13 |         carry = adderResult[4];\n      |                            ^\n                   ... For warning description see https://verilator.org/warn/SELRANGE?v=5.020\n                   ... Use \"/* verilator lint_off SELRANGE */\" and lint_on around source to disable this message.\n%Warning-WIDTHEXPAND: /workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:13:15: Operator ASSIGN expects 2 bits on the Assign RHS, but Assign RHS's SEL generates 1 bits.\n                                                                                           : ... note: In instance 'TopModule'\n   13 |         carry = adderResult[4];\n      |               ^\n%Warning-WIDTHTRUNC: /workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:15:14: Operator ASSIGN expects 1 bits on the Assign RHS, but Assign RHS's VARREF 'carry' generates 2 bits.\n                                                                                          : ... note: In instance 'TopModule'\n   15 |         cout = carry;\n      |              ^\n%Error-PROCASSWIRE: /workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:14:9: Procedural assignment to wire, perhaps intended var (IEEE 1800-2017 6.5): 'sum'\n                                                                                        : ... note: In instance 'TopModule'\n   14 |         sum = adderResult[3:0];\n      |         ^~~\n%Error-PROCASSWIRE: /workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:15:9: Procedural assignment to wire, perhaps intended var (IEEE 1800-2017 6.5): 'cout'\n                                                                                        : ... note: In instance 'TopModule'\n   15 |         cout = carry;\n      |         ^~~~\n%Error: Exiting due to 2 error(s)\n\n/workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:14: error: sum is not a valid l-value in tb.dut.\n/workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:4:      : sum is declared here as wire.\n/workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:15: error: cout is not a valid l-value in tb.dut.\n/workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v:5:      : cout is declared here as wire.\n2 error(s) during elaboration.",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v",
+      "iverilog -g2012 -o /workspace/results/local_builtin/repairs_0/adder4/round_0/sim.vvp /workspace/results/local_builtin/repairs_0/adder4/round_0/dut.v /workspace/results/local_builtin/repairs_0/adder4/round_0/tb.v"
+    ]
+  },
+  "error": null
+}

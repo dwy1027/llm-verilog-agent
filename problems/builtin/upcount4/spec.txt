@@ -1,0 +1,8 @@
+Implement a module named TopModule with the following interface.
+
+ - input        clk
+ - input        rst
+ - input        en
+ - output [3:0] q
+
+q is a 4-bit register. rst is an active-HIGH synchronous reset: on the rising edge of clk, if rst is HIGH, q becomes 0. Otherwise, if en is HIGH, q increments by 1 and wraps from 15 to 0. If rst and en are both LOW, q holds its value. After power-up the testbench asserts rst for the first clock, so the first observed q after that edge must be 0.

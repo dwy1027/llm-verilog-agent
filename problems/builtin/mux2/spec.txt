@@ -1,0 +1,8 @@
+Implement a module named TopModule with the following interface. All ports are one bit.
+
+ - input  sel
+ - input  a
+ - input  b
+ - output y
+
+When sel is LOW, y must follow a. When sel is HIGH, y must follow b.

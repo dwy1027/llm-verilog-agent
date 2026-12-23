@@ -1,0 +1,16 @@
+The following experiments were not measured in the environment that produced the committed results.
+
+1. Hosted OpenAI-compatible model on the built-in set
+   Reason: no LLM_API_KEY or OPENAI_API_KEY was present.
+   Command: bash scripts/run_openai_eval.sh
+
+2. Hosted OpenAI-compatible model on the full VerilogEval spec-to-rtl set (156 problems)
+   Reason: no API key was present.
+   Command: bash scripts/run_openai_eval.sh
+
+3. Local model on the full VerilogEval spec-to-rtl set (156 problems)
+   Reason: CPU time; a reduced subset of 8 problems was measured instead.
+   Command: VE_LIMIT=156 bash scripts/run_local_eval.sh
+
+4. FPGA or ASIC synthesis, timing, area, and power
+   Reason: no board or synthesis flow was available.

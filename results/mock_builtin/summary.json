@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-12-23T20:41:28.127309+00:00",
+  "summaries": [
+    {
+      "dataset": "builtin",
+      "backend": "mock",
+      "max_repairs": 0,
+      "n_problems": 8,
+      "n_passed": 0,
+      "pass_at_1": 0.0
+    },
+    {
+      "dataset": "builtin",
+      "backend": "mock",
+      "max_repairs": 2,
+      "n_problems": 8,
+      "n_passed": 8,
+      "pass_at_1": 1.0
+    }
+  ],
+  "problems": [
+    "adder4",
+    "and2",
+    "detect101",
+    "dff_arst",
+    "mux2",
+    "prio_enc4",
+    "shift4",
+    "upcount4"
+  ]
+}

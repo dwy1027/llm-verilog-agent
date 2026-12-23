@@ -1,0 +1,23 @@
+{
+  "round": 2,
+  "raw_response": "```verilog\nmodule TopModule (\n    input clk,\n    input rst,\n    input en,\n    output reg [3:0] q\n);\n\n    reg [3:0] reg_q = 0;\n\n    always @(posedge clk or posedge rst) begin\n        if (rst) begin\n            reg_q <= 0;\n        end else if (en) begin\n            reg_q <= (reg_q + 1) % 16;\n        end\n    end\n\nendmodule\n```",
+  "hdl": "module TopModule (\n    input clk,\n    input rst,\n    input en,\n    output reg [3:0] q\n);\n\n    reg [3:0] reg_q = 0;\n\n    always @(posedge clk or posedge rst) begin\n        if (rst) begin\n            reg_q <= 0;\n        end else if (en) begin\n            reg_q <= (reg_q + 1) % 16;\n        end\n    end\n\nendmodule\n",
+  "check": {
+    "passed": false,
+    "stage": "simulate",
+    "lint_ok": true,
+    "compile_ok": true,
+    "sim_ok": false,
+    "mismatches": 21,
+    "samples": 21,
+    "stdout": "mismatch t=6000 q=x expected=0\nmismatch t=16000 q=x expected=1\nmismatch t=26000 q=x expected=2\nmismatch t=36000 q=x expected=3\nmismatch t=46000 q=x expected=4\nmismatch t=56000 q=x expected=5\nmismatch t=66000 q=x expected=6\nmismatch t=76000 q=x expected=7\nmismatch t=86000 q=x expected=8\nmismatch t=96000 q=x expected=9\nmismatch t=106000 q=x expected=10\nmismatch t=116000 q=x expected=11\nmismatch t=126000 q=x expected=12\nmismatch t=136000 q=x expected=13\nmismatch t=146000 q=x expected=14\nmismatch t=156000 q=x expected=15\nmismatch t=166000 q=x expected=0\nmismatch t=176000 q=x expected=1\nmismatch t=186000 q=x expected=2\nmismatch t=196000 q=x expected=2\nmismatch t=206000 q=x expected=0\nMismatches: 21 in 21 samples\nTEST FAILED\n/workspace/results/local_builtin/repairs_2/upcount4/round_2/tb.v:48: $finish called at 206000 (1ps)\n",
+    "stderr": "",
+    "feedback": "%Warning-WIDTHTRUNC: /workspace/results/local_builtin/repairs_2/upcount4/round_2/dut.v:14:19: Operator ASSIGNDLY expects 4 bits on the Assign RHS, but Assign RHS's MODDIV generates 32 or 5 bits.\n                                                                                            : ... note: In instance 'TopModule'\n   14 |             reg_q <= (reg_q + 1) % 16;\n      |                   ^~\n                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.020\n                     ... Use \"/* verilator lint_off WIDTHTRUNC */\" and lint_on around source to disable this message.\n\nmismatch t=6000 q=x expected=0\nmismatch t=16000 q=x expected=1\nmismatch t=26000 q=x expected=2\nmismatch t=36000 q=x expected=3\nmismatch t=46000 q=x expected=4\nmismatch t=56000 q=x expected=5\nmismatch t=66000 q=x expected=6\nmismatch t=76000 q=x expected=7\nmismatch t=86000 q=x expected=8\nmismatch t=96000 q=x expected=9\nmismatch t=106000 q=x expected=10\nmismatch t=116000 q=x expected=11\nmismatch t=126000 q=x expected=12\nmismatch t=136000 q=x expected=13\nmismatch t=146000 q=x expected=14\nmismatch t=156000 q=x expected=15\nmismatch t=166000 q=x expected=0\nmismatch t=176000 q=x expected=1\nmismatch t=186000 q=x expected=2\nmismatch t=196000 q=x expected=2\nmismatch t=206000 q=x expected=0\nMismatches: 21 in 21 samples\nTEST FAILED\n/workspace/results/local_builtin/repairs_2/upcount4/round_2/tb.v:48: $finish called at 206000 (1ps)",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/local_builtin/repairs_2/upcount4/round_2/dut.v",
+      "iverilog -g2012 -o /workspace/results/local_builtin/repairs_2/upcount4/round_2/sim.vvp /workspace/results/local_builtin/repairs_2/upcount4/round_2/dut.v /workspace/results/local_builtin/repairs_2/upcount4/round_2/tb.v",
+      "vvp /workspace/results/local_builtin/repairs_2/upcount4/round_2/sim.vvp"
+    ]
+  },
+  "error": null
+}

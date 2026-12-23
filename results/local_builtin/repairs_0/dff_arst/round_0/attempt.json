@@ -1,0 +1,23 @@
+{
+  "round": 0,
+  "raw_response": "```verilog\nmodule TopModule (\n    input clk,\n    input arst,\n    input d,\n    output reg q\n);\n\nalways @(posedge clk or posedge arst) begin\n    if (arst) begin\n        q <= 1'b0;\n    end else begin\n        q <= d;\n    end\nend\n\nendmodule\n```",
+  "hdl": "module TopModule (\n    input clk,\n    input arst,\n    input d,\n    output reg q\n);\n\nalways @(posedge clk or posedge arst) begin\n    if (arst) begin\n        q <= 1'b0;\n    end else begin\n        q <= d;\n    end\nend\n\nendmodule\n",
+  "check": {
+    "passed": true,
+    "stage": "pass",
+    "lint_ok": true,
+    "compile_ok": true,
+    "sim_ok": true,
+    "mismatches": 0,
+    "samples": 5,
+    "stdout": "Mismatches: 0 in 5 samples\nTEST PASSED\n/workspace/results/local_builtin/repairs_0/dff_arst/round_0/tb.v:49: $finish called at 36000 (1ps)\n",
+    "stderr": "",
+    "feedback": "",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/local_builtin/repairs_0/dff_arst/round_0/dut.v",
+      "iverilog -g2012 -o /workspace/results/local_builtin/repairs_0/dff_arst/round_0/sim.vvp /workspace/results/local_builtin/repairs_0/dff_arst/round_0/dut.v /workspace/results/local_builtin/repairs_0/dff_arst/round_0/tb.v",
+      "vvp /workspace/results/local_builtin/repairs_0/dff_arst/round_0/sim.vvp"
+    ]
+  },
+  "error": null
+}

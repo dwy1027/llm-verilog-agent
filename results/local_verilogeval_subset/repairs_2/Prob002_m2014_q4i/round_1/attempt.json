@@ -1,0 +1,23 @@
+{
+  "round": 1,
+  "raw_response": "```verilog\nmodule TopModule (\n    output reg out\n);\n\nalways @(*) begin\n    out = 0;\nend\n\nendmodule\n```",
+  "hdl": "module TopModule (\n    output reg out\n);\n\nalways @(*) begin\n    out = 0;\nend\n\nendmodule\n",
+  "check": {
+    "passed": false,
+    "stage": "simulate",
+    "lint_ok": true,
+    "compile_ok": true,
+    "sim_ok": false,
+    "mismatches": 100,
+    "samples": 100,
+    "stdout": "VCD info: dumpfile wave.vcd opened for output.\n/workspace/results/local_verilogeval_subset/repairs_2/Prob002_m2014_q4i/round_1/Prob002_m2014_q4i_test.sv:14: $finish called at 501 (1ps)\nHint: Output 'out' has 100 mismatches. First mismatch occurred at time 5.\nHint: Total mismatched samples is 100 out of 100 samples\n\nSimulation finished at 501 ps\nMismatches: 100 in 100 samples\n",
+    "stderr": "",
+    "feedback": "/workspace/results/local_verilogeval_subset/repairs_2/Prob002_m2014_q4i/round_1/dut.v:5: warning: @* found no sensitivities so it will never trigger.\n\nVCD info: dumpfile wave.vcd opened for output.\n/workspace/results/local_verilogeval_subset/repairs_2/Prob002_m2014_q4i/round_1/Prob002_m2014_q4i_test.sv:14: $finish called at 501 (1ps)\nHint: Output 'out' has 100 mismatches. First mismatch occurred at time 5.\nHint: Total mismatched samples is 100 out of 100 samples\n\nSimulation finished at 501 ps\nMismatches: 100 in 100 samples",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/local_verilogeval_subset/repairs_2/Prob002_m2014_q4i/round_1/dut.v",
+      "iverilog -g2012 -o /workspace/results/local_verilogeval_subset/repairs_2/Prob002_m2014_q4i/round_1/sim.vvp /workspace/results/local_verilogeval_subset/repairs_2/Prob002_m2014_q4i/round_1/dut.v /workspace/results/local_verilogeval_subset/repairs_2/Prob002_m2014_q4i/round_1/Prob002_m2014_q4i_test.sv /workspace/results/local_verilogeval_subset/repairs_2/Prob002_m2014_q4i/round_1/Prob002_m2014_q4i_ref.sv",
+      "vvp /workspace/results/local_verilogeval_subset/repairs_2/Prob002_m2014_q4i/round_1/sim.vvp"
+    ]
+  },
+  "error": null
+}

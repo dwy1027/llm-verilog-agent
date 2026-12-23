@@ -1,0 +1,23 @@
+{
+  "round": 0,
+  "raw_response": "```verilog\nmodule TopModule (\n    output reg one\n);\n\nalways @(*) begin\n    one = 1'b1;\nend\n\nendmodule\n```",
+  "hdl": "module TopModule (\n    output reg one\n);\n\nalways @(*) begin\n    one = 1'b1;\nend\n\nendmodule\n",
+  "check": {
+    "passed": false,
+    "stage": "simulate",
+    "lint_ok": true,
+    "compile_ok": true,
+    "sim_ok": false,
+    "mismatches": 20,
+    "samples": 20,
+    "stdout": "VCD info: dumpfile wave.vcd opened for output.\n/workspace/results/local_verilogeval_subset/repairs_2/Prob003_step_one/round_0/Prob003_step_one_test.sv:30: $finish called at 102 (1ps)\nHint: Output 'one' has 20 mismatches. First mismatch occurred at time 5.\nHint: Total mismatched samples is 20 out of 20 samples\n\nSimulation finished at 102 ps\nMismatches: 20 in 20 samples\n",
+    "stderr": "",
+    "feedback": "/workspace/results/local_verilogeval_subset/repairs_2/Prob003_step_one/round_0/dut.v:5: warning: @* found no sensitivities so it will never trigger.\n\nVCD info: dumpfile wave.vcd opened for output.\n/workspace/results/local_verilogeval_subset/repairs_2/Prob003_step_one/round_0/Prob003_step_one_test.sv:30: $finish called at 102 (1ps)\nHint: Output 'one' has 20 mismatches. First mismatch occurred at time 5.\nHint: Total mismatched samples is 20 out of 20 samples\n\nSimulation finished at 102 ps\nMismatches: 20 in 20 samples",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/local_verilogeval_subset/repairs_2/Prob003_step_one/round_0/dut.v",
+      "iverilog -g2012 -o /workspace/results/local_verilogeval_subset/repairs_2/Prob003_step_one/round_0/sim.vvp /workspace/results/local_verilogeval_subset/repairs_2/Prob003_step_one/round_0/dut.v /workspace/results/local_verilogeval_subset/repairs_2/Prob003_step_one/round_0/Prob003_step_one_test.sv /workspace/results/local_verilogeval_subset/repairs_2/Prob003_step_one/round_0/Prob003_step_one_ref.sv",
+      "vvp /workspace/results/local_verilogeval_subset/repairs_2/Prob003_step_one/round_0/sim.vvp"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,36 @@
+[builtin] repairs=0 adder4: FAIL
+[builtin] repairs=0 and2: FAIL
+[builtin] repairs=0 detect101: FAIL
+[builtin] repairs=0 dff_arst: FAIL
+[builtin] repairs=0 mux2: FAIL
+[builtin] repairs=0 prio_enc4: FAIL
+[builtin] repairs=0 shift4: FAIL
+[builtin] repairs=0 upcount4: FAIL
+pass@1 repairs=0: 0/8 = 0.0000
+[builtin] repairs=2 adder4: PASS
+[builtin] repairs=2 and2: PASS
+[builtin] repairs=2 detect101: PASS
+[builtin] repairs=2 dff_arst: PASS
+[builtin] repairs=2 mux2: PASS
+[builtin] repairs=2 prio_enc4: PASS
+[builtin] repairs=2 shift4: PASS
+[builtin] repairs=2 upcount4: PASS
+pass@1 repairs=2: 8/8 = 1.0000
+[
+  {
+    "dataset": "builtin",
+    "backend": "mock",
+    "max_repairs": 0,
+    "n_problems": 8,
+    "n_passed": 0,
+    "pass_at_1": 0.0
+  },
+  {
+    "dataset": "builtin",
+    "backend": "mock",
+    "max_repairs": 2,
+    "n_problems": 8,
+    "n_passed": 8,
+    "pass_at_1": 1.0
+  }
+]

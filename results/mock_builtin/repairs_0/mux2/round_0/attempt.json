@@ -1,0 +1,23 @@
+{
+  "round": 0,
+  "raw_response": "```verilog\nmodule TopModule (\n  input  sel,\n  input  a,\n  input  b,\n  output y\n);\n  assign y = sel ? a : b;\nendmodule\n```\n",
+  "hdl": "module TopModule (\n  input  sel,\n  input  a,\n  input  b,\n  output y\n);\n  assign y = sel ? a : b;\nendmodule\n",
+  "check": {
+    "passed": false,
+    "stage": "simulate",
+    "lint_ok": true,
+    "compile_ok": true,
+    "sim_ok": false,
+    "mismatches": 4,
+    "samples": 8,
+    "stdout": "mismatch sel=0 a=0 b=1 y=1 expected=0\nmismatch sel=0 a=1 b=0 y=0 expected=1\nmismatch sel=1 a=0 b=1 y=0 expected=1\nmismatch sel=1 a=1 b=0 y=1 expected=0\nMismatches: 4 in 8 samples\nTEST FAILED\n/workspace/results/mock_builtin/repairs_0/mux2/round_0/tb.v:26: $finish called at 8000 (1ps)\n",
+    "stderr": "",
+    "feedback": "mismatch sel=0 a=0 b=1 y=1 expected=0\nmismatch sel=0 a=1 b=0 y=0 expected=1\nmismatch sel=1 a=0 b=1 y=0 expected=1\nmismatch sel=1 a=1 b=0 y=1 expected=0\nMismatches: 4 in 8 samples\nTEST FAILED\n/workspace/results/mock_builtin/repairs_0/mux2/round_0/tb.v:26: $finish called at 8000 (1ps)",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/mock_builtin/repairs_0/mux2/round_0/dut.v",
+      "iverilog -g2012 -o /workspace/results/mock_builtin/repairs_0/mux2/round_0/sim.vvp /workspace/results/mock_builtin/repairs_0/mux2/round_0/dut.v /workspace/results/mock_builtin/repairs_0/mux2/round_0/tb.v",
+      "vvp /workspace/results/mock_builtin/repairs_0/mux2/round_0/sim.vvp"
+    ]
+  },
+  "error": null
+}

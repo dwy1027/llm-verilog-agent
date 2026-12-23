@@ -1,0 +1,36 @@
+[verilogeval] repairs=0 Prob001_zero: FAIL
+[verilogeval] repairs=0 Prob002_m2014_q4i: FAIL
+[verilogeval] repairs=0 Prob003_step_one: FAIL
+[verilogeval] repairs=0 Prob004_vector2: FAIL
+[verilogeval] repairs=0 Prob005_notgate: PASS
+[verilogeval] repairs=0 Prob006_vectorr: FAIL
+[verilogeval] repairs=0 Prob007_wire: PASS
+[verilogeval] repairs=0 Prob008_m2014_q4h: PASS
+pass@1 repairs=0: 3/8 = 0.3750
+[verilogeval] repairs=2 Prob001_zero: FAIL
+[verilogeval] repairs=2 Prob002_m2014_q4i: FAIL
+[verilogeval] repairs=2 Prob003_step_one: FAIL
+[verilogeval] repairs=2 Prob004_vector2: FAIL
+[verilogeval] repairs=2 Prob005_notgate: PASS
+[verilogeval] repairs=2 Prob006_vectorr: FAIL
+[verilogeval] repairs=2 Prob007_wire: PASS
+[verilogeval] repairs=2 Prob008_m2014_q4h: PASS
+pass@1 repairs=2: 3/8 = 0.3750
+[
+  {
+    "dataset": "verilogeval",
+    "backend": "llamacpp",
+    "max_repairs": 0,
+    "n_problems": 8,
+    "n_passed": 3,
+    "pass_at_1": 0.375
+  },
+  {
+    "dataset": "verilogeval",
+    "backend": "llamacpp",
+    "max_repairs": 2,
+    "n_problems": 8,
+    "n_passed": 3,
+    "pass_at_1": 0.375
+  }
+]

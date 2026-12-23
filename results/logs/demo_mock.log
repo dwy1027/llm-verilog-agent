@@ -1,0 +1,23 @@
+Demo problem: mux2
+Implement a module named TopModule with the following interface. All ports are one bit.
+
+ - input  sel
+ - input  a
+ - input  b
+ - output y
+
+When sel is LOW, y must follow a. When sel is HIGH, y must follow b.
+
+passed=True repairs_used=1 attempts=2
+Final module:
+module TopModule (
+  input  sel,
+  input  a,
+  input  b,
+  output y
+);
+  assign y = sel ? b : a;
+endmodule
+
+Artifacts: /workspace/work/demo
+Repo root: /workspace

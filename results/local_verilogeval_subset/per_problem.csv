@@ -1,0 +1,17 @@
+dataset,problem_id,max_repairs,passed,repairs_used,attempts,stage,lint_ok,mismatches,samples
+verilogeval,Prob001_zero,0,False,0,1,compile,False,,
+verilogeval,Prob002_m2014_q4i,0,False,0,1,compile,False,,
+verilogeval,Prob003_step_one,0,False,0,1,simulate,True,20,20
+verilogeval,Prob004_vector2,0,False,0,1,compile,False,,
+verilogeval,Prob005_notgate,0,True,0,1,pass,True,0,239
+verilogeval,Prob006_vectorr,0,False,0,1,compile,False,,
+verilogeval,Prob007_wire,0,True,0,1,pass,True,0,120
+verilogeval,Prob008_m2014_q4h,0,True,0,1,pass,True,0,100
+verilogeval,Prob001_zero,2,False,2,3,compile,False,,
+verilogeval,Prob002_m2014_q4i,2,False,2,3,simulate,True,100,100
+verilogeval,Prob003_step_one,2,False,2,3,simulate,True,20,20
+verilogeval,Prob004_vector2,2,False,2,3,compile,False,,
+verilogeval,Prob005_notgate,2,True,0,1,pass,True,0,239
+verilogeval,Prob006_vectorr,2,False,2,3,simulate,True,203,218
+verilogeval,Prob007_wire,2,True,0,1,pass,True,0,120
+verilogeval,Prob008_m2014_q4h,2,True,0,1,pass,True,0,100

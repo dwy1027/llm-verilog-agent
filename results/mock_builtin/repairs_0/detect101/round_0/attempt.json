@@ -1,0 +1,23 @@
+{
+  "round": 0,
+  "raw_response": "```verilog\nmodule TopModule (\n  input  clk,\n  input  rst,\n  input  din,\n  output detected\n);\n  localparam S0 = 2'd0, S1 = 2'd1, S2 = 2'd2, S3 = 2'd3;\n  reg [1:0] state;\n\n  always @(posedge clk) begin\n    if (rst) state <= S0;\n    else begin\n      case (state)\n        S0: state <= din ? S1 : S0;\n        S1: state <= din ? S1 : S2;\n        S2: state <= din ? S3 : S0;\n        S3: state <= din ? S1 : S2;\n        default: state <= S0;\n      endcase\n    end\n  end\n\n  assign detected = (state == S2);\nendmodule\n```\n",
+  "hdl": "module TopModule (\n  input  clk,\n  input  rst,\n  input  din,\n  output detected\n);\n  localparam S0 = 2'd0, S1 = 2'd1, S2 = 2'd2, S3 = 2'd3;\n  reg [1:0] state;\n\n  always @(posedge clk) begin\n    if (rst) state <= S0;\n    else begin\n      case (state)\n        S0: state <= din ? S1 : S0;\n        S1: state <= din ? S1 : S2;\n        S2: state <= din ? S3 : S0;\n        S3: state <= din ? S1 : S2;\n        default: state <= S0;\n      endcase\n    end\n  end\n\n  assign detected = (state == S2);\nendmodule\n",
+  "check": {
+    "passed": false,
+    "stage": "simulate",
+    "lint_ok": true,
+    "compile_ok": true,
+    "sim_ok": false,
+    "mismatches": 12,
+    "samples": 17,
+    "stdout": "mismatch i=2 din=0 detected=1 expected=0 window=110\nmismatch i=3 din=1 detected=0 expected=1 window=101\nmismatch i=4 din=0 detected=1 expected=0 window=010\nmismatch i=5 din=1 detected=0 expected=1 window=101\nmismatch i=7 din=0 detected=1 expected=0 window=110\nmismatch i=8 din=1 detected=0 expected=1 window=101\nmismatch i=9 din=0 detected=1 expected=0 window=010\nmismatch i=10 din=1 detected=0 expected=1 window=101\nmismatch i=12 din=0 detected=1 expected=0 window=110\nmismatch i=13 din=1 detected=0 expected=1 window=101\nmismatch i=14 din=0 detected=1 expected=0 window=010\nmismatch i=15 din=1 detected=0 expected=1 window=101\nMismatches: 12 in 17 samples\nTEST FAILED\n/workspace/results/mock_builtin/repairs_0/detect101/round_0/tb.v:45: $finish called at 166000 (1ps)\n",
+    "stderr": "",
+    "feedback": "mismatch i=2 din=0 detected=1 expected=0 window=110\nmismatch i=3 din=1 detected=0 expected=1 window=101\nmismatch i=4 din=0 detected=1 expected=0 window=010\nmismatch i=5 din=1 detected=0 expected=1 window=101\nmismatch i=7 din=0 detected=1 expected=0 window=110\nmismatch i=8 din=1 detected=0 expected=1 window=101\nmismatch i=9 din=0 detected=1 expected=0 window=010\nmismatch i=10 din=1 detected=0 expected=1 window=101\nmismatch i=12 din=0 detected=1 expected=0 window=110\nmismatch i=13 din=1 detected=0 expected=1 window=101\nmismatch i=14 din=0 detected=1 expected=0 window=010\nmismatch i=15 din=1 detected=0 expected=1 window=101\nMismatches: 12 in 17 samples\nTEST FAILED\n/workspace/results/mock_builtin/repairs_0/detect101/round_0/tb.v:45: $finish called at 166000 (1ps)",
+    "commands": [
+      "verilator --lint-only -Wno-fatal --top-module TopModule /workspace/results/mock_builtin/repairs_0/detect101/round_0/dut.v",
+      "iverilog -g2012 -o /workspace/results/mock_builtin/repairs_0/detect101/round_0/sim.vvp /workspace/results/mock_builtin/repairs_0/detect101/round_0/dut.v /workspace/results/mock_builtin/repairs_0/detect101/round_0/tb.v",
+      "vvp /workspace/results/mock_builtin/repairs_0/detect101/round_0/sim.vvp"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-12-23T20:51:23.953737+00:00",
+  "summaries": [
+    {
+      "dataset": "builtin",
+      "backend": "llamacpp",
+      "max_repairs": 0,
+      "n_problems": 8,
+      "n_passed": 2,
+      "pass_at_1": 0.25
+    },
+    {
+      "dataset": "builtin",
+      "backend": "llamacpp",
+      "max_repairs": 2,
+      "n_problems": 8,
+      "n_passed": 2,
+      "pass_at_1": 0.25
+    }
+  ],
+  "problems": [
+    "adder4",
+    "and2",
+    "detect101",
+    "dff_arst",
+    "mux2",
+    "prio_enc4",
+    "shift4",
+    "upcount4"
+  ]
+}

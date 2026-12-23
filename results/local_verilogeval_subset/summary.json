@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-12-23T20:52:45.398210+00:00",
+  "summaries": [
+    {
+      "dataset": "verilogeval",
+      "backend": "llamacpp",
+      "max_repairs": 0,
+      "n_problems": 8,
+      "n_passed": 3,
+      "pass_at_1": 0.375
+    },
+    {
+      "dataset": "verilogeval",
+      "backend": "llamacpp",
+      "max_repairs": 2,
+      "n_problems": 8,
+      "n_passed": 3,
+      "pass_at_1": 0.375
+    }
+  ],
+  "problems": [
+    "Prob001_zero",
+    "Prob002_m2014_q4i",
+    "Prob003_step_one",
+    "Prob004_vector2",
+    "Prob005_notgate",
+    "Prob006_vectorr",
+    "Prob007_wire",
+    "Prob008_m2014_q4h"
+  ]
+}
