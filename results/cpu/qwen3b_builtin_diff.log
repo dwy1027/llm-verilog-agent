@@ -1,0 +1,50 @@
+[builtin] repairs=0 adder4: FAIL synth=True
+[builtin] repairs=0 and2: PASS synth=True
+[builtin] repairs=0 detect101: FAIL synth=True
+[builtin] repairs=0 dff_arst: FAIL synth=True
+[builtin] repairs=0 mux2: FAIL synth=False
+[builtin] repairs=0 prio_enc4: FAIL synth=False
+[builtin] repairs=0 shift4: FAIL synth=True
+[builtin] repairs=0 upcount4: FAIL synth=False
+pass@1 repairs=0: 1/8 = 0.1250
+[builtin] repairs=2 adder4: FAIL synth=True
+[builtin] repairs=2 and2: PASS synth=True
+[builtin] repairs=2 detect101: FAIL synth=True
+[builtin] repairs=2 dff_arst: FAIL synth=True
+[builtin] repairs=2 mux2: FAIL synth=False
+[builtin] repairs=2 prio_enc4: PASS synth=True
+[builtin] repairs=2 shift4: PASS synth=True
+[builtin] repairs=2 upcount4: FAIL synth=False
+pass@1 repairs=2: 3/8 = 0.3750
+[
+  {
+    "dataset": "builtin",
+    "backend": "llamacpp",
+    "model": "local-model",
+    "max_repairs": 0,
+    "n_problems": 8,
+    "n_passed": 1,
+    "pass_at_1": 0.125,
+    "n_synth": 5,
+    "synth_pass_rate": 0.625,
+    "repair_success_rate": null,
+    "avg_prompt_tokens": 312.625,
+    "avg_completion_tokens": 108.0,
+    "avg_latency_s": 10.4812125
+  },
+  {
+    "dataset": "builtin",
+    "backend": "llamacpp",
+    "model": "local-model",
+    "max_repairs": 2,
+    "n_problems": 8,
+    "n_passed": 3,
+    "pass_at_1": 0.375,
+    "n_synth": 6,
+    "synth_pass_rate": 0.75,
+    "repair_success_rate": 0.0,
+    "avg_prompt_tokens": 1441.625,
+    "avg_completion_tokens": 241.125,
+    "avg_latency_s": 24.120975
+  }
+]

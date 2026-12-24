@@ -1,0 +1,98 @@
+[verilogeval] repairs=0 Prob001_zero: FAIL synth=True
+[verilogeval] repairs=0 Prob002_m2014_q4i: FAIL synth=True
+[verilogeval] repairs=0 Prob003_step_one: FAIL synth=True
+[verilogeval] repairs=0 Prob004_vector2: FAIL synth=False
+[verilogeval] repairs=0 Prob005_notgate: FAIL synth=True
+[verilogeval] repairs=0 Prob006_vectorr: FAIL synth=False
+[verilogeval] repairs=0 Prob007_wire: PASS synth=True
+[verilogeval] repairs=0 Prob008_m2014_q4h: PASS synth=True
+[verilogeval] repairs=0 Prob009_popcount3: FAIL synth=False
+[verilogeval] repairs=0 Prob010_mt2015_q4a: PASS synth=True
+[verilogeval] repairs=0 Prob011_norgate: FAIL synth=True
+[verilogeval] repairs=0 Prob012_xnorgate: FAIL synth=True
+[verilogeval] repairs=0 Prob013_m2014_q4e: FAIL synth=True
+[verilogeval] repairs=0 Prob014_andgate: FAIL synth=True
+[verilogeval] repairs=0 Prob015_vector1: FAIL synth=False
+[verilogeval] repairs=0 Prob016_m2014_q4j: FAIL synth=False
+[verilogeval] repairs=0 Prob017_mux2to1v: FAIL synth=False
+[verilogeval] repairs=0 Prob018_mux256to1: FAIL synth=False
+[verilogeval] repairs=0 Prob019_m2014_q4f: FAIL synth=False
+[verilogeval] repairs=0 Prob020_mt2015_eq2: FAIL synth=True
+[verilogeval] repairs=0 Prob021_mux256to1v: FAIL synth=False
+[verilogeval] repairs=0 Prob022_mux2to1: FAIL synth=True
+[verilogeval] repairs=0 Prob023_vector100r: FAIL synth=False
+[verilogeval] repairs=0 Prob024_hadd: PASS synth=True
+[verilogeval] repairs=0 Prob025_reduction: PASS synth=True
+[verilogeval] repairs=0 Prob026_alwaysblock1: FAIL synth=True
+[verilogeval] repairs=0 Prob027_fadd: PASS synth=True
+[verilogeval] repairs=0 Prob028_m2014_q4a: FAIL synth=True
+[verilogeval] repairs=0 Prob029_m2014_q4g: FAIL synth=True
+[verilogeval] repairs=0 Prob030_popcount255: PASS synth=True
+[verilogeval] repairs=0 Prob031_dff: PASS synth=True
+[verilogeval] repairs=0 Prob032_vector0: FAIL synth=False
+pass@1 repairs=0: 8/32 = 0.2500
+[verilogeval] repairs=2 Prob001_zero: FAIL synth=True
+[verilogeval] repairs=2 Prob002_m2014_q4i: FAIL synth=True
+[verilogeval] repairs=2 Prob003_step_one: FAIL synth=True
+[verilogeval] repairs=2 Prob004_vector2: FAIL synth=True
+[verilogeval] repairs=2 Prob005_notgate: FAIL synth=True
+[verilogeval] repairs=2 Prob006_vectorr: FAIL synth=False
+[verilogeval] repairs=2 Prob007_wire: PASS synth=True
+[verilogeval] repairs=2 Prob008_m2014_q4h: PASS synth=True
+[verilogeval] repairs=2 Prob009_popcount3: FAIL synth=False
+[verilogeval] repairs=2 Prob010_mt2015_q4a: PASS synth=True
+[verilogeval] repairs=2 Prob011_norgate: PASS synth=True
+[verilogeval] repairs=2 Prob012_xnorgate: FAIL synth=True
+[verilogeval] repairs=2 Prob013_m2014_q4e: PASS synth=True
+[verilogeval] repairs=2 Prob014_andgate: FAIL synth=True
+[verilogeval] repairs=2 Prob015_vector1: FAIL synth=False
+[verilogeval] repairs=2 Prob016_m2014_q4j: FAIL synth=False
+[verilogeval] repairs=2 Prob017_mux2to1v: FAIL synth=True
+[verilogeval] repairs=2 Prob018_mux256to1: PASS synth=True
+[verilogeval] repairs=2 Prob019_m2014_q4f: FAIL synth=False
+[verilogeval] repairs=2 Prob020_mt2015_eq2: PASS synth=True
+[verilogeval] repairs=2 Prob021_mux256to1v: PASS synth=True
+[verilogeval] repairs=2 Prob022_mux2to1: FAIL synth=True
+[verilogeval] repairs=2 Prob023_vector100r: FAIL synth=False
+[verilogeval] repairs=2 Prob024_hadd: PASS synth=True
+[verilogeval] repairs=2 Prob025_reduction: PASS synth=True
+[verilogeval] repairs=2 Prob026_alwaysblock1: FAIL synth=True
+[verilogeval] repairs=2 Prob027_fadd: PASS synth=True
+[verilogeval] repairs=2 Prob028_m2014_q4a: FAIL synth=True
+[verilogeval] repairs=2 Prob029_m2014_q4g: FAIL synth=True
+[verilogeval] repairs=2 Prob030_popcount255: PASS synth=True
+[verilogeval] repairs=2 Prob031_dff: PASS synth=True
+[verilogeval] repairs=2 Prob032_vector0: FAIL synth=True
+pass@1 repairs=2: 13/32 = 0.4062
+[
+  {
+    "dataset": "verilogeval",
+    "backend": "llamacpp",
+    "model": "local-model",
+    "max_repairs": 0,
+    "n_problems": 32,
+    "n_passed": 8,
+    "pass_at_1": 0.25,
+    "n_synth": 21,
+    "synth_pass_rate": 0.65625,
+    "repair_success_rate": null,
+    "avg_prompt_tokens": 285.71875,
+    "avg_completion_tokens": 65.96875,
+    "avg_latency_s": 6.141084375
+  },
+  {
+    "dataset": "verilogeval",
+    "backend": "llamacpp",
+    "model": "local-model",
+    "max_repairs": 2,
+    "n_problems": 32,
+    "n_passed": 13,
+    "pass_at_1": 0.40625,
+    "n_synth": 26,
+    "synth_pass_rate": 0.8125,
+    "repair_success_rate": 0.17391304347826086,
+    "avg_prompt_tokens": 1435.40625,
+    "avg_completion_tokens": 149.375,
+    "avg_latency_s": 16.665471875
+  }
+]

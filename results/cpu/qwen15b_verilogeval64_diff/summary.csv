@@ -1,0 +1,3 @@
+dataset,backend,model,max_repairs,n_problems,n_passed,pass_at_1,n_synth,synth_pass_rate,repair_success_rate,avg_prompt_tokens,avg_completion_tokens,avg_latency_s
+verilogeval,llamacpp,local-model,0,64,17,0.265625,57,0.890625,,309.21875,129.765625,6.37015
+verilogeval,llamacpp,local-model,2,64,17,0.265625,57,0.890625,0.0,1881.84375,271.546875,16.0567796875

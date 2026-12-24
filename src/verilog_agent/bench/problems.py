@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import fnmatch
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -55,6 +56,7 @@ def load_verilogeval(
     problem_ids: list[str] | None = None,
     *,
     limit: int | None = None,
+    subset: str | None = None,
 ) -> list[Problem]:
     root = verilogeval_root()
     if not root.is_dir():
@@ -69,6 +71,7 @@ def load_verilogeval(
     if problem_ids:
         wanted = set(problem_ids)
         ids = [pid for pid in ids if pid in wanted]
+    ids = apply_subset(ids, subset)
     if limit is not None:
         ids = ids[:limit]
 
@@ -91,3 +94,27 @@ def load_verilogeval(
             )
         )
     return problems
+
+
+def apply_subset(ids: list[str], subset: str | None) -> list[str]:
+    """Filter problem ids.
+
+    Accepted forms:
+    - empty / None: unchanged
+    - ``first:N``: first N ids
+    - ``glob:PATTERN`` or a pattern containing ``*`` / ``?``
+    - comma-separated ids
+    """
+    if not subset:
+        return ids
+    text = subset.strip()
+    if text.startswith("first:"):
+        n = int(text.split(":", 1)[1])
+        return ids[:n]
+    if text.startswith("glob:"):
+        pattern = text.split(":", 1)[1]
+        return [pid for pid in ids if fnmatch.fnmatch(pid, pattern)]
+    if "*" in text or "?" in text:
+        return [pid for pid in ids if fnmatch.fnmatch(pid, text)]
+    wanted = {part.strip() for part in text.split(",") if part.strip()}
+    return [pid for pid in ids if pid in wanted]

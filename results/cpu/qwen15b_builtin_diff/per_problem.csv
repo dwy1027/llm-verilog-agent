@@ -1,0 +1,17 @@
+dataset,problem_id,max_repairs,passed,passed_first,repairs_used,attempts,stage,lint_ok,mismatches,samples,synth_ok,cell_count,prompt_tokens,completion_tokens,latency_s
+builtin,adder4,0,False,False,0,1,compile,False,,,True,14,275,114,5.1699
+builtin,and2,0,False,False,0,1,compile,False,,,True,1,259,71,3.3075
+builtin,detect101,0,False,False,0,1,simulate,True,7,17,True,12,347,306,13.9387
+builtin,dff_arst,0,True,True,0,1,pass,True,0,5,True,1,310,76,3.8399
+builtin,mux2,0,False,False,0,1,compile,False,,,True,1,265,73,3.3255
+builtin,prio_enc4,0,False,False,0,1,compile,False,,,False,,378,118,5.7116
+builtin,shift4,0,True,True,0,1,pass,True,0,9,True,4,328,88,4.2384
+builtin,upcount4,0,True,True,0,1,pass,True,0,21,True,14,339,119,5.5449
+builtin,adder4,2,False,False,2,3,compile,False,,,True,14,3213,342,20.7466
+builtin,and2,2,False,False,2,3,compile,False,,,True,1,2207,177,13.102
+builtin,detect101,2,False,False,2,3,simulate,True,7,17,True,12,2987,918,46.9739
+builtin,dff_arst,2,True,True,0,1,pass,True,0,5,True,1,310,76,3.7781
+builtin,mux2,2,False,False,2,3,compile,False,,,True,1,2175,219,12.4533
+builtin,prio_enc4,2,False,False,2,3,compile,False,,,False,,3318,354,20.4769
+builtin,shift4,2,True,True,0,1,pass,True,0,9,True,4,328,88,4.1396
+builtin,upcount4,2,True,True,0,1,pass,True,0,21,True,14,339,119,5.6687

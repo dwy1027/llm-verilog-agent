@@ -5,7 +5,7 @@ PIP := $(BIN)/pip
 PY := $(BIN)/python
 AGENT := $(BIN)/verilog-agent
 
-.PHONY: venv install test demo tools download-verilogeval eval-mock eval-oracle eval-local eval-openai clean
+.PHONY: venv install test demo tools download-verilogeval eval-mock eval-oracle eval-local eval-openai eval-cpu eval-gpu compare clean
 
 venv:
 	$(PYTHON) -m venv $(VENV)
@@ -37,6 +37,15 @@ eval-local: venv
 
 eval-openai: venv
 	bash scripts/run_openai_eval.sh
+
+eval-cpu: venv
+	bash scripts/run_cpu_eval.sh
+
+eval-gpu: venv
+	bash scripts/run_gpu_eval.sh
+
+compare: venv
+	bash scripts/compare_models.sh
 
 clean:
 	rm -rf $(VENV) work .pytest_cache src/*.egg-info

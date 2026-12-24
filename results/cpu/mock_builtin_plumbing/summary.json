@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-12-24T01:06:09.421415+00:00",
+  "summaries": [
+    {
+      "dataset": "builtin",
+      "backend": "mock",
+      "model": "mock",
+      "max_repairs": 0,
+      "n_problems": 8,
+      "n_passed": 0,
+      "pass_at_1": 0.0,
+      "n_synth": 8,
+      "synth_pass_rate": 1.0,
+      "repair_success_rate": null,
+      "avg_prompt_tokens": 300.875,
+      "avg_completion_tokens": 57.25,
+      "avg_latency_s": 0.0005
+    },
+    {
+      "dataset": "builtin",
+      "backend": "mock",
+      "model": "mock",
+      "max_repairs": 2,
+      "n_problems": 8,
+      "n_passed": 8,
+      "pass_at_1": 1.0,
+      "n_synth": 8,
+      "synth_pass_rate": 1.0,
+      "repair_success_rate": 1.0,
+      "avg_prompt_tokens": 964.625,
+      "avg_completion_tokens": 114.625,
+      "avg_latency_s": 0.00065
+    }
+  ],
+  "problems": [
+    "adder4",
+    "and2",
+    "detect101",
+    "dff_arst",
+    "mux2",
+    "prio_enc4",
+    "shift4",
+    "upcount4"
+  ],
+  "include_diff": true,
+  "synth": true,
+  "note": "mock backend scores measure pipeline plumbing only"
+}

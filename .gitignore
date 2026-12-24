@@ -9,6 +9,9 @@ dist/
 build/
 third_party/
 work/
+results/gpu/*/
+!results/gpu/.gitkeep
+!results/gpu/NOT_MEASURED.md
 models/
 *.gguf
 *.vcd
