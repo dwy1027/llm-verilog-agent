@@ -24,7 +24,20 @@ if [[ ! -f "${DEST}/LICENSE" ]]; then
   exit 1
 fi
 
+SPEC_DIR="${DEST}/dataset_spec-to-rtl"
+if [[ ! -d "${SPEC_DIR}" ]]; then
+  echo "Downloaded tree is missing dataset_spec-to-rtl; refusing to continue." >&2
+  exit 1
+fi
+
+N_PROBLEMS=0
+if [[ -f "${SPEC_DIR}/problems.txt" ]]; then
+  N_PROBLEMS="$(grep -cve '^[[:space:]]*$' "${SPEC_DIR}/problems.txt" || true)"
+fi
+
 echo "VerilogEval is available at ${DEST}"
+echo "Spec-to-RTL problems: ${N_PROBLEMS} (VerilogEval v2 dataset_spec-to-rtl)"
 echo "License file: ${DEST}/LICENSE (MIT, Copyright NVIDIA Research Projects)"
+echo "The dataset is not committed to this repository."
 echo "Cite: Liu et al., VerilogEval, ICCAD 2023, https://arxiv.org/abs/2309.07544"
 echo "Cite: Pinckney et al., Revisiting VerilogEval, https://arxiv.org/abs/2408.11053"

@@ -22,7 +22,7 @@ Weights: ${TARGET}
 
 Start an OpenAI-compatible server with llama.cpp:
 
-  llama-server -m ${TARGET} --host 127.0.0.1 --port 8080 -c 4096
+  llama-server -m ${TARGET} --host 127.0.0.1 --port 8080 -c 8192
 
 Or with Ollama:
 

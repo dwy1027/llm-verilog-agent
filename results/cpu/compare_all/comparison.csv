@@ -1,0 +1,11 @@
+run,dataset,backend,model,max_repairs,n_problems,n_passed,pass_at_1,synth_pass_rate,repair_success_rate,avg_prompt_tokens,avg_completion_tokens,avg_latency_s,plumbing_only
+qwen15b_builtin_diff,builtin,llamacpp,local-model,0,8,3,0.375,0.875,,312.625,120.625,5.63455,False
+qwen15b_builtin_diff,builtin,llamacpp,local-model,2,8,3,0.375,0.875,0.0,1859.625,286.625,15.9173875,False
+qwen15b_builtin_nodiff,builtin,llamacpp,local-model,0,8,3,0.375,0.875,,312.625,120.625,5.70385,False
+qwen15b_builtin_nodiff,builtin,llamacpp,local-model,2,8,3,0.375,0.875,0.0,1909.625,332.75,18.5595375,False
+qwen15b_verilogeval64_diff,verilogeval,llamacpp,local-model,0,64,17,0.265625,0.890625,,309.21875,129.765625,6.37015,False
+qwen15b_verilogeval64_diff,verilogeval,llamacpp,local-model,2,64,17,0.265625,0.890625,0.0,1881.84375,271.546875,16.0567796875,False
+qwen3b_builtin_diff,builtin,llamacpp,local-model,0,8,1,0.125,0.625,,312.625,108.0,10.4812125,False
+qwen3b_builtin_diff,builtin,llamacpp,local-model,2,8,3,0.375,0.75,0.0,1441.625,241.125,24.120975,False
+qwen3b_verilogeval32_diff,verilogeval,llamacpp,local-model,0,32,8,0.25,0.65625,,285.71875,65.96875,6.141084375,False
+qwen3b_verilogeval32_diff,verilogeval,llamacpp,local-model,2,32,13,0.40625,0.8125,0.17391304347826086,1435.40625,149.375,16.665471875,False

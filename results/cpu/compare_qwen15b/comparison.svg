@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="280">
+  <text x="16" y="20" font-size="14">pass@1 comparison</text>
+  <rect x="40" y="153" width="40" height="67" fill="#3b6ea5"/>
+  <text x="60" y="240" text-anchor="middle" font-size="10">local-model|k=0</text>
+  <text x="60" y="147" text-anchor="middle" font-size="10">0.38</text>
+  <rect x="110" y="153" width="40" height="67" fill="#3b6ea5"/>
+  <text x="130" y="240" text-anchor="middle" font-size="10">local-model|k=2</text>
+  <text x="130" y="147" text-anchor="middle" font-size="10">0.38</text>
+  <rect x="180" y="153" width="40" height="67" fill="#3b6ea5"/>
+  <text x="200" y="240" text-anchor="middle" font-size="10">local-model|k=0</text>
+  <text x="200" y="147" text-anchor="middle" font-size="10">0.38</text>
+  <rect x="250" y="153" width="40" height="67" fill="#3b6ea5"/>
+  <text x="270" y="240" text-anchor="middle" font-size="10">local-model|k=2</text>
+  <text x="270" y="147" text-anchor="middle" font-size="10">0.38</text>
+  <rect x="320" y="173" width="40" height="47" fill="#3b6ea5"/>
+  <text x="340" y="240" text-anchor="middle" font-size="10">local-model|k=0</text>
+  <text x="340" y="167" text-anchor="middle" font-size="10">0.27</text>
+  <rect x="390" y="173" width="40" height="47" fill="#3b6ea5"/>
+  <text x="410" y="240" text-anchor="middle" font-size="10">local-model|k=2</text>
+  <text x="410" y="167" text-anchor="middle" font-size="10">0.27</text>
+</svg>

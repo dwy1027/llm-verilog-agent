@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-12-24T00:17:47.427179+00:00",
+  "summaries": [
+    {
+      "dataset": "builtin",
+      "backend": "llamacpp",
+      "model": "local-model",
+      "max_repairs": 0,
+      "n_problems": 8,
+      "n_passed": 3,
+      "pass_at_1": 0.375,
+      "n_synth": 7,
+      "synth_pass_rate": 0.875,
+      "repair_success_rate": null,
+      "avg_prompt_tokens": 312.625,
+      "avg_completion_tokens": 120.625,
+      "avg_latency_s": 5.63455
+    },
+    {
+      "dataset": "builtin",
+      "backend": "llamacpp",
+      "model": "local-model",
+      "max_repairs": 2,
+      "n_problems": 8,
+      "n_passed": 3,
+      "pass_at_1": 0.375,
+      "n_synth": 7,
+      "synth_pass_rate": 0.875,
+      "repair_success_rate": 0.0,
+      "avg_prompt_tokens": 1859.625,
+      "avg_completion_tokens": 286.625,
+      "avg_latency_s": 15.9173875
+    }
+  ],
+  "problems": [
+    "adder4",
+    "and2",
+    "detect101",
+    "dff_arst",
+    "mux2",
+    "prio_enc4",
+    "shift4",
+    "upcount4"
+  ],
+  "include_diff": true,
+  "synth": true,
+  "note": null
+}

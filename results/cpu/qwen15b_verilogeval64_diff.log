@@ -1,0 +1,297 @@
+[verilogeval] repairs=0 Prob001_zero: FAIL synth=True
+[verilogeval] repairs=0 Prob002_m2014_q4i: FAIL synth=False
+[verilogeval] repairs=0 Prob003_step_one: FAIL synth=True
+[verilogeval] repairs=0 Prob004_vector2: FAIL synth=True
+[verilogeval] repairs=0 Prob005_notgate: PASS synth=True
+[verilogeval] repairs=0 Prob006_vectorr: FAIL synth=True
+[verilogeval] repairs=0 Prob007_wire: PASS synth=True
+[verilogeval] repairs=0 Prob008_m2014_q4h: PASS synth=True
+[verilogeval] repairs=0 Prob009_popcount3: FAIL synth=False
+[verilogeval] repairs=0 Prob010_mt2015_q4a: PASS synth=True
+[verilogeval] repairs=0 Prob011_norgate: PASS synth=True
+[verilogeval] repairs=0 Prob012_xnorgate: PASS synth=True
+[verilogeval] repairs=0 Prob013_m2014_q4e: PASS synth=True
+[verilogeval] repairs=0 Prob014_andgate: PASS synth=True
+[verilogeval] repairs=0 Prob015_vector1: PASS synth=True
+[verilogeval] repairs=0 Prob016_m2014_q4j: FAIL synth=False
+[verilogeval] repairs=0 Prob017_mux2to1v: FAIL synth=True
+[verilogeval] repairs=0 Prob018_mux256to1: FAIL synth=True
+[verilogeval] repairs=0 Prob019_m2014_q4f: FAIL synth=True
+[verilogeval] repairs=0 Prob020_mt2015_eq2: FAIL synth=False
+[verilogeval] repairs=0 Prob021_mux256to1v: FAIL synth=True
+[verilogeval] repairs=0 Prob022_mux2to1: FAIL synth=True
+[verilogeval] repairs=0 Prob023_vector100r: FAIL synth=True
+[verilogeval] repairs=0 Prob024_hadd: PASS synth=True
+[verilogeval] repairs=0 Prob025_reduction: FAIL synth=True
+[verilogeval] repairs=0 Prob026_alwaysblock1: PASS synth=True
+[verilogeval] repairs=0 Prob027_fadd: PASS synth=True
+[verilogeval] repairs=0 Prob028_m2014_q4a: FAIL synth=True
+[verilogeval] repairs=0 Prob029_m2014_q4g: FAIL synth=True
+[verilogeval] repairs=0 Prob030_popcount255: FAIL synth=True
+[verilogeval] repairs=0 Prob031_dff: FAIL synth=True
+[verilogeval] repairs=0 Prob032_vector0: FAIL synth=False
+[verilogeval] repairs=0 Prob033_ece241_2014_q1c: FAIL synth=True
+[verilogeval] repairs=0 Prob034_dff8: FAIL synth=True
+[verilogeval] repairs=0 Prob035_count1to10: FAIL synth=True
+[verilogeval] repairs=0 Prob036_ringer: FAIL synth=True
+[verilogeval] repairs=0 Prob037_review2015_count1k: FAIL synth=True
+[verilogeval] repairs=0 Prob038_count15: FAIL synth=True
+[verilogeval] repairs=0 Prob039_always_if: PASS synth=True
+[verilogeval] repairs=0 Prob040_count10: FAIL synth=True
+[verilogeval] repairs=0 Prob041_dff8r: FAIL synth=True
+[verilogeval] repairs=0 Prob042_vector4: FAIL synth=True
+[verilogeval] repairs=0 Prob043_vector5: PASS synth=True
+[verilogeval] repairs=0 Prob044_vectorgates: PASS synth=True
+[verilogeval] repairs=0 Prob045_edgedetect2: FAIL synth=True
+[verilogeval] repairs=0 Prob046_dff8p: FAIL synth=True
+[verilogeval] repairs=0 Prob047_dff8ar: FAIL synth=True
+[verilogeval] repairs=0 Prob048_m2014_q4c: FAIL synth=True
+[verilogeval] repairs=0 Prob049_m2014_q4b: FAIL synth=True
+[verilogeval] repairs=0 Prob050_kmap1: FAIL synth=True
+[verilogeval] repairs=0 Prob051_gates4: PASS synth=True
+[verilogeval] repairs=0 Prob052_gates100: FAIL synth=True
+[verilogeval] repairs=0 Prob053_m2014_q4d: FAIL synth=True
+[verilogeval] repairs=0 Prob054_edgedetect: FAIL synth=False
+[verilogeval] repairs=0 Prob055_conditional: FAIL synth=True
+[verilogeval] repairs=0 Prob056_ece241_2013_q7: FAIL synth=True
+[verilogeval] repairs=0 Prob057_kmap2: FAIL synth=False
+[verilogeval] repairs=0 Prob058_alwaysblock2: FAIL synth=True
+[verilogeval] repairs=0 Prob059_wire4: PASS synth=True
+[verilogeval] repairs=0 Prob060_m2014_q4k: FAIL synth=True
+[verilogeval] repairs=0 Prob061_2014_q4a: FAIL synth=True
+[verilogeval] repairs=0 Prob062_bugs_mux2: FAIL synth=True
+[verilogeval] repairs=0 Prob063_review2015_shiftcount: FAIL synth=True
+[verilogeval] repairs=0 Prob064_vector3: FAIL synth=True
+pass@1 repairs=0: 17/64 = 0.2656
+[verilogeval] repairs=2 Prob001_zero: FAIL synth=True
+[verilogeval] repairs=2 Prob002_m2014_q4i: FAIL synth=False
+[verilogeval] repairs=2 Prob003_step_one: FAIL synth=True
+[verilogeval] repairs=2 Prob004_vector2: FAIL synth=True
+[verilogeval] repairs=2 Prob005_notgate: PASS synth=True
+[verilogeval] repairs=2 Prob006_vectorr: FAIL synth=True
+[verilogeval] repairs=2 Prob007_wire: PASS synth=True
+[verilogeval] repairs=2 Prob008_m2014_q4h: PASS synth=True
+[verilogeval] repairs=2 Prob009_popcount3: FAIL synth=True
+[verilogeval] repairs=2 Prob010_mt2015_q4a: PASS synth=True
+[verilogeval] repairs=2 Prob011_norgate: PASS synth=True
+[verilogeval] repairs=2 Prob012_xnorgate: PASS synth=True
+[verilogeval] repairs=2 Prob013_m2014_q4e: PASS synth=True
+[verilogeval] repairs=2 Prob014_andgate: PASS synth=True
+[verilogeval] repairs=2 Prob015_vector1: PASS synth=True
+[verilogeval] repairs=2 Prob016_m2014_q4j: FAIL synth=False
+[verilogeval] repairs=2 Prob017_mux2to1v: FAIL synth=True
+[verilogeval] repairs=2 Prob018_mux256to1: FAIL synth=True
+[verilogeval] repairs=2 Prob019_m2014_q4f: FAIL synth=True
+[verilogeval] repairs=2 Prob020_mt2015_eq2: FAIL synth=False
+Traceback (most recent call last):
+  File "/agent/repos/llm-verilog-agent/src/verilog_agent/llm/openai_compat.py", line 48, in complete
+    with urllib.request.urlopen(request, timeout=self.config.timeout_s) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/agent/repos/llm-verilog-agent/.venv/bin/verilog-agent", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/agent/repos/llm-verilog-agent/src/verilog_agent/cli.py", line 70, in main
+    return _cmd_eval(args)
+           ^^^^^^^^^^^^^^^
+  File "/agent/repos/llm-verilog-agent/src/verilog_agent/cli.py", line 163, in _cmd_eval
+    payload = evaluate(
+              ^^^^^^^^^
+  File "/agent/repos/llm-verilog-agent/src/verilog_agent/bench/harness.py", line 124, in evaluate
+    rows_for_budget.append(_run_one(problem))
+                           ^^^^^^^^^^^^^^^^^
+  File "/agent/repos/llm-verilog-agent/src/verilog_agent/bench/harness.py", line 81, in _run_one
+    result = run_pipeline(
+             ^^^^^^^^^^^^^
+  File "/agent/repos/llm-verilog-agent/src/verilog_agent/pipeline.py", line 107, in run_pipeline
+    raw = backend.complete(messages, metadata=metadata)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/agent/repos/llm-verilog-agent/src/verilog_agent/bench/harness.py", line 192, in complete
+    text = self.inner.complete(messages, metadata=metadata)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/agent/repos/llm-verilog-agent/src/verilog_agent/llm/openai_compat.py", line 52, in complete
+    raise LLMError(f"HTTP {exc.code} from {url}: {detail}") from exc
+verilog_agent.llm.base.LLMError: HTTP 400 from http://127.0.0.1:8080/v1/chat/completions: {"error":{"code":400,"message":"request (4382 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4382,"n_ctx":4096}}
+[verilogeval] repairs=0 Prob001_zero: FAIL synth=True
+[verilogeval] repairs=0 Prob002_m2014_q4i: FAIL synth=False
+[verilogeval] repairs=0 Prob003_step_one: FAIL synth=True
+[verilogeval] repairs=0 Prob004_vector2: FAIL synth=True
+[verilogeval] repairs=0 Prob005_notgate: PASS synth=True
+[verilogeval] repairs=0 Prob006_vectorr: FAIL synth=True
+[verilogeval] repairs=0 Prob007_wire: PASS synth=True
+[verilogeval] repairs=0 Prob008_m2014_q4h: PASS synth=True
+[verilogeval] repairs=0 Prob009_popcount3: FAIL synth=False
+[verilogeval] repairs=0 Prob010_mt2015_q4a: PASS synth=True
+[verilogeval] repairs=0 Prob011_norgate: PASS synth=True
+[verilogeval] repairs=0 Prob012_xnorgate: PASS synth=True
+[verilogeval] repairs=0 Prob013_m2014_q4e: PASS synth=True
+[verilogeval] repairs=0 Prob014_andgate: PASS synth=True
+[verilogeval] repairs=0 Prob015_vector1: PASS synth=True
+[verilogeval] repairs=0 Prob016_m2014_q4j: FAIL synth=False
+[verilogeval] repairs=0 Prob017_mux2to1v: FAIL synth=True
+[verilogeval] repairs=0 Prob018_mux256to1: FAIL synth=True
+[verilogeval] repairs=0 Prob019_m2014_q4f: FAIL synth=True
+[verilogeval] repairs=0 Prob020_mt2015_eq2: FAIL synth=False
+[verilogeval] repairs=0 Prob021_mux256to1v: FAIL synth=True
+[verilogeval] repairs=0 Prob022_mux2to1: FAIL synth=True
+[verilogeval] repairs=0 Prob023_vector100r: FAIL synth=True
+[verilogeval] repairs=0 Prob024_hadd: PASS synth=True
+[verilogeval] repairs=0 Prob025_reduction: FAIL synth=True
+[verilogeval] repairs=0 Prob026_alwaysblock1: PASS synth=True
+[verilogeval] repairs=0 Prob027_fadd: PASS synth=True
+[verilogeval] repairs=0 Prob028_m2014_q4a: FAIL synth=True
+[verilogeval] repairs=0 Prob029_m2014_q4g: FAIL synth=True
+[verilogeval] repairs=0 Prob030_popcount255: FAIL synth=True
+[verilogeval] repairs=0 Prob031_dff: FAIL synth=True
+[verilogeval] repairs=0 Prob032_vector0: FAIL synth=False
+[verilogeval] repairs=0 Prob033_ece241_2014_q1c: FAIL synth=True
+[verilogeval] repairs=0 Prob034_dff8: FAIL synth=True
+[verilogeval] repairs=0 Prob035_count1to10: FAIL synth=True
+[verilogeval] repairs=0 Prob036_ringer: FAIL synth=True
+[verilogeval] repairs=0 Prob037_review2015_count1k: FAIL synth=True
+[verilogeval] repairs=0 Prob038_count15: FAIL synth=True
+[verilogeval] repairs=0 Prob039_always_if: PASS synth=True
+[verilogeval] repairs=0 Prob040_count10: FAIL synth=True
+[verilogeval] repairs=0 Prob041_dff8r: FAIL synth=True
+[verilogeval] repairs=0 Prob042_vector4: FAIL synth=True
+[verilogeval] repairs=0 Prob043_vector5: PASS synth=True
+[verilogeval] repairs=0 Prob044_vectorgates: PASS synth=True
+[verilogeval] repairs=0 Prob045_edgedetect2: FAIL synth=True
+[verilogeval] repairs=0 Prob046_dff8p: FAIL synth=True
+[verilogeval] repairs=0 Prob047_dff8ar: FAIL synth=True
+[verilogeval] repairs=0 Prob048_m2014_q4c: FAIL synth=True
+[verilogeval] repairs=0 Prob049_m2014_q4b: FAIL synth=True
+[verilogeval] repairs=0 Prob050_kmap1: FAIL synth=True
+[verilogeval] repairs=0 Prob051_gates4: PASS synth=True
+[verilogeval] repairs=0 Prob052_gates100: FAIL synth=True
+[verilogeval] repairs=0 Prob053_m2014_q4d: FAIL synth=True
+[verilogeval] repairs=0 Prob054_edgedetect: FAIL synth=False
+[verilogeval] repairs=0 Prob055_conditional: FAIL synth=True
+[verilogeval] repairs=0 Prob056_ece241_2013_q7: FAIL synth=True
+[verilogeval] repairs=0 Prob057_kmap2: FAIL synth=False
+[verilogeval] repairs=0 Prob058_alwaysblock2: FAIL synth=True
+[verilogeval] repairs=0 Prob059_wire4: PASS synth=True
+[verilogeval] repairs=0 Prob060_m2014_q4k: FAIL synth=True
+[verilogeval] repairs=0 Prob061_2014_q4a: FAIL synth=True
+[verilogeval] repairs=0 Prob062_bugs_mux2: FAIL synth=True
+[verilogeval] repairs=0 Prob063_review2015_shiftcount: FAIL synth=True
+[verilogeval] repairs=0 Prob064_vector3: FAIL synth=True
+pass@1 repairs=0: 17/64 = 0.2656
+[verilogeval] repairs=2 Prob001_zero: FAIL synth=True
+[verilogeval] repairs=2 Prob002_m2014_q4i: FAIL synth=False
+[verilogeval] repairs=2 Prob003_step_one: FAIL synth=True
+[verilogeval] repairs=2 Prob004_vector2: FAIL synth=True
+[verilogeval] repairs=2 Prob005_notgate: PASS synth=True
+[verilogeval] repairs=2 Prob006_vectorr: FAIL synth=True
+[verilogeval] repairs=2 Prob007_wire: PASS synth=True
+[verilogeval] repairs=2 Prob008_m2014_q4h: PASS synth=True
+[verilogeval] repairs=2 Prob009_popcount3: FAIL synth=True
+[verilogeval] repairs=2 Prob010_mt2015_q4a: PASS synth=True
+[verilogeval] repairs=2 Prob011_norgate: PASS synth=True
+[verilogeval] repairs=2 Prob012_xnorgate: PASS synth=True
+[verilogeval] repairs=2 Prob013_m2014_q4e: PASS synth=True
+[verilogeval] repairs=2 Prob014_andgate: PASS synth=True
+[verilogeval] repairs=2 Prob015_vector1: PASS synth=True
+[verilogeval] repairs=2 Prob016_m2014_q4j: FAIL synth=False
+[verilogeval] repairs=2 Prob017_mux2to1v: FAIL synth=True
+[verilogeval] repairs=2 Prob018_mux256to1: FAIL synth=True
+[verilogeval] repairs=2 Prob019_m2014_q4f: FAIL synth=True
+[verilogeval] repairs=2 Prob020_mt2015_eq2: FAIL synth=False
+[verilogeval] repairs=2 Prob021_mux256to1v: FAIL synth=True
+[verilogeval] repairs=2 Prob022_mux2to1: FAIL synth=True
+[verilogeval] repairs=2 Prob023_vector100r: FAIL synth=True
+[verilogeval] repairs=2 Prob024_hadd: PASS synth=True
+[verilogeval] repairs=2 Prob025_reduction: FAIL synth=True
+[verilogeval] repairs=2 Prob026_alwaysblock1: PASS synth=True
+[verilogeval] repairs=2 Prob027_fadd: PASS synth=True
+[verilogeval] repairs=2 Prob028_m2014_q4a: FAIL synth=True
+[verilogeval] repairs=2 Prob029_m2014_q4g: FAIL synth=True
+[verilogeval] repairs=2 Prob030_popcount255: FAIL synth=False
+[verilogeval] repairs=2 Prob031_dff: FAIL synth=True
+[verilogeval] repairs=2 Prob032_vector0: FAIL synth=False
+[verilogeval] repairs=2 Prob033_ece241_2014_q1c: FAIL synth=True
+[verilogeval] repairs=2 Prob034_dff8: FAIL synth=True
+[verilogeval] repairs=2 Prob035_count1to10: FAIL synth=True
+[verilogeval] repairs=2 Prob036_ringer: FAIL synth=True
+[verilogeval] repairs=2 Prob037_review2015_count1k: FAIL synth=True
+[verilogeval] repairs=2 Prob038_count15: FAIL synth=True
+[verilogeval] repairs=2 Prob039_always_if: PASS synth=True
+[verilogeval] repairs=2 Prob040_count10: FAIL synth=True
+[verilogeval] repairs=2 Prob041_dff8r: FAIL synth=True
+[verilogeval] repairs=2 Prob042_vector4: FAIL synth=True
+[verilogeval] repairs=2 Prob043_vector5: PASS synth=True
+[verilogeval] repairs=2 Prob044_vectorgates: PASS synth=True
+[verilogeval] repairs=2 Prob045_edgedetect2: FAIL synth=True
+[verilogeval] repairs=2 Prob046_dff8p: FAIL synth=True
+[verilogeval] repairs=2 Prob047_dff8ar: FAIL synth=False
+[verilogeval] repairs=2 Prob048_m2014_q4c: FAIL synth=True
+[verilogeval] repairs=2 Prob049_m2014_q4b: FAIL synth=True
+[verilogeval] repairs=2 Prob050_kmap1: FAIL synth=True
+[verilogeval] repairs=2 Prob051_gates4: PASS synth=True
+[verilogeval] repairs=2 Prob052_gates100: FAIL synth=True
+[verilogeval] repairs=2 Prob053_m2014_q4d: FAIL synth=True
+[verilogeval] repairs=2 Prob054_edgedetect: FAIL synth=True
+[verilogeval] repairs=2 Prob055_conditional: FAIL synth=True
+[verilogeval] repairs=2 Prob056_ece241_2013_q7: FAIL synth=True
+[verilogeval] repairs=2 Prob057_kmap2: FAIL synth=False
+[verilogeval] repairs=2 Prob058_alwaysblock2: FAIL synth=True
+[verilogeval] repairs=2 Prob059_wire4: PASS synth=True
+[verilogeval] repairs=2 Prob060_m2014_q4k: FAIL synth=True
+[verilogeval] repairs=2 Prob061_2014_q4a: FAIL synth=True
+[verilogeval] repairs=2 Prob062_bugs_mux2: FAIL synth=True
+[verilogeval] repairs=2 Prob063_review2015_shiftcount: FAIL synth=True
+[verilogeval] repairs=2 Prob064_vector3: FAIL synth=True
+pass@1 repairs=2: 17/64 = 0.2656
+[
+  {
+    "dataset": "verilogeval",
+    "backend": "llamacpp",
+    "model": "local-model",
+    "max_repairs": 0,
+    "n_problems": 64,
+    "n_passed": 17,
+    "pass_at_1": 0.265625,
+    "n_synth": 57,
+    "synth_pass_rate": 0.890625,
+    "repair_success_rate": null,
+    "avg_prompt_tokens": 309.21875,
+    "avg_completion_tokens": 129.765625,
+    "avg_latency_s": 6.37015
+  },
+  {
+    "dataset": "verilogeval",
+    "backend": "llamacpp",
+    "model": "local-model",
+    "max_repairs": 2,
+    "n_problems": 64,
+    "n_passed": 17,
+    "pass_at_1": 0.265625,
+    "n_synth": 57,
+    "synth_pass_rate": 0.890625,
+    "repair_success_rate": 0.0,
+    "avg_prompt_tokens": 1881.84375,
+    "avg_completion_tokens": 271.546875,
+    "avg_latency_s": 16.0567796875
+  }
+]

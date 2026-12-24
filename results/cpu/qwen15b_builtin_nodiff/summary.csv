@@ -1,0 +1,3 @@
+dataset,backend,model,max_repairs,n_problems,n_passed,pass_at_1,n_synth,synth_pass_rate,repair_success_rate,avg_prompt_tokens,avg_completion_tokens,avg_latency_s
+builtin,llamacpp,local-model,0,8,3,0.375,7,0.875,,312.625,120.625,5.70385
+builtin,llamacpp,local-model,2,8,3,0.375,7,0.875,0.0,1909.625,332.75,18.5595375

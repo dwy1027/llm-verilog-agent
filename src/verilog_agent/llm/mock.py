@@ -1,12 +1,19 @@
-"""Deterministic mock backend used by unit tests, CI, and the offline demo."""
+"""Deterministic mock backend for unit tests, CI, and pipeline plumbing checks.
+
+This stub is not a language model. In repair mode the first round returns a
+buggy module and later rounds return the reference module. That exercises
+compile, simulate, feedback, and reporting. It is not evidence of repair skill.
+"""
 
 from __future__ import annotations
 
 from pathlib import Path
 from typing import Any
 
+import time
+
 from verilog_agent.bench.problems import builtin_root
-from verilog_agent.llm.base import LLMError
+from verilog_agent.llm.base import CompletionStats, LLMError
 
 FAIL_MODULE = """module TopModule (
   output dummy
@@ -23,6 +30,7 @@ class MockBackend:
         if mode not in {"repair", "oracle", "fail"}:
             raise LLMError(f"Unknown mock mode: {mode}")
         self.mode = mode
+        self.last_stats = CompletionStats()
 
     def complete(
         self,
@@ -30,8 +38,23 @@ class MockBackend:
         *,
         metadata: dict[str, Any] | None = None,
     ) -> str:
-        del messages
+        started = time.perf_counter()
         metadata = metadata or {}
+        text = self._respond(messages, metadata)
+        self.last_stats = CompletionStats(
+            prompt_tokens=max(1, sum(len(m.get("content", "")) for m in messages) // 4),
+            completion_tokens=max(1, len(text) // 4),
+            latency_s=time.perf_counter() - started,
+            estimated=True,
+        )
+        return text
+
+    def _respond(
+        self,
+        messages: list[dict[str, str]],
+        metadata: dict[str, Any],
+    ) -> str:
+        del messages
         problem_id = metadata.get("problem_id")
         round_idx = int(metadata.get("round", 0))
         module_name = metadata.get("module_name", "TopModule")

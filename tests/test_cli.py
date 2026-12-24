@@ -5,6 +5,7 @@ def test_tools_command_reports_hdl_binaries(capsys):
     rc = main(["tools"])
     captured = capsys.readouterr()
     assert "iverilog" in captured.out
+    assert "yosys" in captured.out
     assert rc in (0, 1)
 
 
